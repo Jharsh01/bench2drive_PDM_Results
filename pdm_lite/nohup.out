@@ -1,0 +1,9 @@
+220 routes, 3 jobs, from 2026-10-27 05:29:31
+220 routes, 3 jobs, from 2026-10-27 15:14:46
+finished 2026-10-27 19:36:21
+# PDM-Lite on Bench2Drive
+
+- routes with a result: 211 of 220 (Bench2Drive's numbers are over all 220); 9 run without one (listed at the end)
+- **driving score 97.04**, **success rate 92.4 %** (Bench2Drive's merge_route_json.py)
+- mean route completion 99.4 %, mean penalty 0.973
+- simulated 99 min in 4.8 h of leaderboard time (server start-up not included)

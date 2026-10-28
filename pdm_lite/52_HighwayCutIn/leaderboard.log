@@ -1,0 +1,60 @@
+/home/harsh/carla-expert-nmpc/external/carla/CarlaUE4.sh -RenderOffScreen -nosound -carla-rpc-port=20100 -graphicsadapter=0 None
+4.26.2-0+++UE4+Release-4.26 522 0
+Disabling core dumps.
+load_world success , attempts=0
+traffic_manager init success, try_time=0
+
+[1m========= Preparing RouteScenario_3074 (repetition 0) =========[0m
+[1m> Loading the world[0m
+[1m> Setting up the agent[0m
+[1m> Running the route[0m
+=== [Agent] -- Wallclock = 2026-10-27 15:30:11.936 -- System time = 0.000 -- Game time = 0.050 -- Ratio = 0.000x
+Sparse Waypoints: 4
+Dense Waypoints: 109
+Fatal Python error: Segmentation fault
+
+Thread 0x000072d0f221e640 (most recent call first):
+  File "/home/harsh/carla-expert-nmpc/external/simlingo/Bench2Drive/leaderboard/leaderboard/scenarios/scenario_manager.py", line 137 in build_scenarios_loop
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 870 in run
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 932 in _bootstrap_inner
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 890 in _bootstrap
+
+Thread 0x000072d0f2a1f640 (most recent call first):
+  File "/home/harsh/carla-expert-nmpc/external/simlingo_venv/lib/python3.8/site-packages/simple_watchdog_timer.py", line 55 in checker
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 870 in run
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 932 in _bootstrap_inner
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 890 in _bootstrap
+
+Thread 0x000072d0f3220640 (most recent call first):
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 302 in wait
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 558 in wait
+  File "/home/harsh/carla-expert-nmpc/external/simlingo_venv/lib/python3.8/site-packages/simple_watchdog_timer.py", line 44 in checker
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 870 in run
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 932 in _bootstrap_inner
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 890 in _bootstrap
+
+Thread 0x000072d0f3a21640 (most recent call first):
+  File "/home/harsh/carla-expert-nmpc/external/simlingo/Bench2Drive/leaderboard/leaderboard/envs/sensor_interface.py", line 77 in run
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 870 in run
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 932 in _bootstrap_inner
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 890 in _bootstrap
+
+Thread 0x000072d0f4222640 (most recent call first):
+  File "/home/harsh/carla-expert-nmpc/external/simlingo/Bench2Drive/leaderboard/leaderboard/envs/sensor_interface.py", line 77 in run
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 870 in run
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 932 in _bootstrap_inner
+  File "/home/harsh/.local/share/uv/python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/threading.py", line 890 in _bootstrap
+
+Current thread 0x000072d22e1a5740 (most recent call first):
+  File "/home/harsh/carla-expert-nmpc/expert/agents/pdm_lite_agent.py", line 82 in _dump_route
+  File "/home/harsh/carla-expert-nmpc/expert/agents/pdm_lite_agent.py", line 67 in _init
+  File "/home/harsh/carla-expert-nmpc/expert/agents/pdm_lite_agent.py", line 91 in run_step
+  File "/home/harsh/carla-expert-nmpc/external/simlingo/Bench2Drive/leaderboard/leaderboard/autoagents/autonomous_agent.py", line 119 in __call__
+  File "/home/harsh/carla-expert-nmpc/external/simlingo/Bench2Drive/leaderboard/leaderboard/autoagents/agent_wrapper.py", line 147 in __call__
+  File "/home/harsh/carla-expert-nmpc/external/simlingo/Bench2Drive/leaderboard/leaderboard/scenarios/scenario_manager.py", line 188 in _tick_scenario
+  File "/home/harsh/carla-expert-nmpc/external/simlingo/Bench2Drive/leaderboard/leaderboard/scenarios/scenario_manager.py", line 161 in run_scenario
+  File "/home/harsh/carla-expert-nmpc/external/simlingo/Bench2Drive/scenario_runner/../leaderboard/leaderboard/leaderboard_evaluator.py", line 418 in _load_and_run_scenario
+  File "/home/harsh/carla-expert-nmpc/external/simlingo/Bench2Drive/scenario_runner/../leaderboard/leaderboard/leaderboard_evaluator.py", line 483 in run
+  File "/home/harsh/carla-expert-nmpc/external/simlingo/Bench2Drive/scenario_runner/../leaderboard/leaderboard/leaderboard_evaluator.py", line 560 in main
+  File "/home/harsh/carla-expert-nmpc/scripts/b2d_evaluator.py", line 67 in <module>
+timeout: the monitored command dumped core

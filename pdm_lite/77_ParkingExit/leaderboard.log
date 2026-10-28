@@ -1,0 +1,471 @@
+/home/harsh/carla-expert-nmpc/external/carla/CarlaUE4.sh -RenderOffScreen -nosound -carla-rpc-port=20102 -graphicsadapter=0 None
+4.26.2-0+++UE4+Release-4.26 522 0
+Disabling core dumps.
+load_world success , attempts=0
+traffic_manager init success, try_time=0
+
+[1m========= Preparing RouteScenario_3514 (repetition 0) =========[0m
+[1m> Loading the world[0m
+WARNING: Traffic sign 22181 overlaps a driving lane. Disabling collision... 
+[1m> Setting up the agent[0m
+[1m> Running the route[0m
+=== [Agent] -- Wallclock = 2026-10-27 16:17:17.584 -- System time = 0.000 -- Game time = 0.050 -- Ratio = 0.000x
+Sparse Waypoints: 4
+Dense Waypoints: 134
+=== [Agent] -- Wallclock = 2026-10-27 16:17:19.197 -- System time = 1.613 -- Game time = 0.100 -- Ratio = 0.062x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:20.383 -- System time = 2.799 -- Game time = 0.150 -- Ratio = 0.054x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:20.515 -- System time = 2.931 -- Game time = 0.200 -- Ratio = 0.068x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:20.659 -- System time = 3.075 -- Game time = 0.250 -- Ratio = 0.081x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:20.785 -- System time = 3.201 -- Game time = 0.300 -- Ratio = 0.094x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:20.931 -- System time = 3.347 -- Game time = 0.350 -- Ratio = 0.105x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:21.068 -- System time = 3.484 -- Game time = 0.400 -- Ratio = 0.115x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:21.208 -- System time = 3.624 -- Game time = 0.450 -- Ratio = 0.124x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:21.347 -- System time = 3.763 -- Game time = 0.500 -- Ratio = 0.133x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:21.508 -- System time = 3.924 -- Game time = 0.550 -- Ratio = 0.140x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:21.686 -- System time = 4.102 -- Game time = 0.600 -- Ratio = 0.146x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:21.820 -- System time = 4.236 -- Game time = 0.650 -- Ratio = 0.153x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:21.962 -- System time = 4.378 -- Game time = 0.700 -- Ratio = 0.160x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:22.097 -- System time = 4.513 -- Game time = 0.750 -- Ratio = 0.166x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:22.242 -- System time = 4.658 -- Game time = 0.800 -- Ratio = 0.172x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:22.438 -- System time = 4.854 -- Game time = 0.850 -- Ratio = 0.175x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:22.566 -- System time = 4.982 -- Game time = 0.900 -- Ratio = 0.181x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:22.706 -- System time = 5.123 -- Game time = 0.950 -- Ratio = 0.185x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:22.830 -- System time = 5.246 -- Game time = 1.000 -- Ratio = 0.191x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:22.972 -- System time = 5.388 -- Game time = 1.050 -- Ratio = 0.195x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:23.138 -- System time = 5.554 -- Game time = 1.100 -- Ratio = 0.198x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:23.288 -- System time = 5.704 -- Game time = 1.150 -- Ratio = 0.202x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:23.431 -- System time = 5.847 -- Game time = 1.200 -- Ratio = 0.205x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:23.572 -- System time = 5.988 -- Game time = 1.250 -- Ratio = 0.209x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:23.710 -- System time = 6.126 -- Game time = 1.300 -- Ratio = 0.212x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:23.869 -- System time = 6.285 -- Game time = 1.350 -- Ratio = 0.215x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:24.006 -- System time = 6.422 -- Game time = 1.400 -- Ratio = 0.218x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:24.136 -- System time = 6.552 -- Game time = 1.450 -- Ratio = 0.221x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:24.270 -- System time = 6.686 -- Game time = 1.500 -- Ratio = 0.224x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:24.376 -- System time = 6.792 -- Game time = 1.550 -- Ratio = 0.228x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:24.539 -- System time = 6.955 -- Game time = 1.600 -- Ratio = 0.230x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:24.669 -- System time = 7.085 -- Game time = 1.650 -- Ratio = 0.233x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:24.780 -- System time = 7.196 -- Game time = 1.700 -- Ratio = 0.236x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:24.915 -- System time = 7.331 -- Game time = 1.750 -- Ratio = 0.239x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:25.055 -- System time = 7.471 -- Game time = 1.800 -- Ratio = 0.241x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:25.221 -- System time = 7.637 -- Game time = 1.850 -- Ratio = 0.242x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:25.350 -- System time = 7.766 -- Game time = 1.900 -- Ratio = 0.245x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:25.490 -- System time = 7.906 -- Game time = 1.950 -- Ratio = 0.247x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:25.635 -- System time = 8.051 -- Game time = 2.000 -- Ratio = 0.248x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:25.755 -- System time = 8.171 -- Game time = 2.050 -- Ratio = 0.251x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:25.932 -- System time = 8.349 -- Game time = 2.100 -- Ratio = 0.252x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:26.038 -- System time = 8.454 -- Game time = 2.150 -- Ratio = 0.254x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:26.153 -- System time = 8.569 -- Game time = 2.200 -- Ratio = 0.257x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:26.288 -- System time = 8.704 -- Game time = 2.250 -- Ratio = 0.259x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:26.404 -- System time = 8.820 -- Game time = 2.300 -- Ratio = 0.261x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:26.550 -- System time = 8.966 -- Game time = 2.350 -- Ratio = 0.262x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:26.654 -- System time = 9.070 -- Game time = 2.400 -- Ratio = 0.265x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:26.788 -- System time = 9.204 -- Game time = 2.450 -- Ratio = 0.266x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:26.905 -- System time = 9.321 -- Game time = 2.500 -- Ratio = 0.268x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:27.020 -- System time = 9.436 -- Game time = 2.550 -- Ratio = 0.270x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:27.179 -- System time = 9.595 -- Game time = 2.600 -- Ratio = 0.271x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:27.318 -- System time = 9.734 -- Game time = 2.650 -- Ratio = 0.272x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:27.492 -- System time = 9.908 -- Game time = 2.700 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:27.617 -- System time = 10.033 -- Game time = 2.750 -- Ratio = 0.274x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:27.746 -- System time = 10.162 -- Game time = 2.800 -- Ratio = 0.276x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:27.872 -- System time = 10.288 -- Game time = 2.850 -- Ratio = 0.277x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:27.983 -- System time = 10.399 -- Game time = 2.900 -- Ratio = 0.279x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:28.122 -- System time = 10.538 -- Game time = 2.950 -- Ratio = 0.280x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:28.249 -- System time = 10.665 -- Game time = 3.000 -- Ratio = 0.281x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:28.387 -- System time = 10.803 -- Game time = 3.050 -- Ratio = 0.282x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:28.555 -- System time = 10.971 -- Game time = 3.100 -- Ratio = 0.283x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:28.684 -- System time = 11.100 -- Game time = 3.150 -- Ratio = 0.284x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:28.815 -- System time = 11.231 -- Game time = 3.200 -- Ratio = 0.285x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:28.942 -- System time = 11.358 -- Game time = 3.250 -- Ratio = 0.286x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:29.071 -- System time = 11.487 -- Game time = 3.300 -- Ratio = 0.287x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:29.210 -- System time = 11.626 -- Game time = 3.350 -- Ratio = 0.288x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:29.337 -- System time = 11.753 -- Game time = 3.400 -- Ratio = 0.289x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:29.439 -- System time = 11.855 -- Game time = 3.450 -- Ratio = 0.291x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:29.559 -- System time = 11.975 -- Game time = 3.500 -- Ratio = 0.292x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:29.672 -- System time = 12.088 -- Game time = 3.550 -- Ratio = 0.294x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:29.819 -- System time = 12.235 -- Game time = 3.600 -- Ratio = 0.294x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:29.916 -- System time = 12.332 -- Game time = 3.650 -- Ratio = 0.296x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:30.083 -- System time = 12.499 -- Game time = 3.700 -- Ratio = 0.296x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:30.207 -- System time = 12.623 -- Game time = 3.750 -- Ratio = 0.297x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:30.334 -- System time = 12.750 -- Game time = 3.800 -- Ratio = 0.298x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:30.486 -- System time = 12.902 -- Game time = 3.850 -- Ratio = 0.298x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:30.618 -- System time = 13.034 -- Game time = 3.900 -- Ratio = 0.299x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:30.737 -- System time = 13.153 -- Game time = 3.950 -- Ratio = 0.300x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:30.855 -- System time = 13.271 -- Game time = 4.000 -- Ratio = 0.301x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:30.993 -- System time = 13.409 -- Game time = 4.050 -- Ratio = 0.302x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:31.150 -- System time = 13.566 -- Game time = 4.100 -- Ratio = 0.302x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:31.270 -- System time = 13.686 -- Game time = 4.150 -- Ratio = 0.303x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:31.414 -- System time = 13.830 -- Game time = 4.200 -- Ratio = 0.304x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:31.550 -- System time = 13.966 -- Game time = 4.250 -- Ratio = 0.304x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:31.674 -- System time = 14.090 -- Game time = 4.300 -- Ratio = 0.305x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:31.829 -- System time = 14.245 -- Game time = 4.350 -- Ratio = 0.305x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:31.942 -- System time = 14.358 -- Game time = 4.400 -- Ratio = 0.306x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:32.063 -- System time = 14.479 -- Game time = 4.450 -- Ratio = 0.307x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:32.174 -- System time = 14.590 -- Game time = 4.500 -- Ratio = 0.308x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:32.305 -- System time = 14.721 -- Game time = 4.550 -- Ratio = 0.309x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:32.449 -- System time = 14.865 -- Game time = 4.600 -- Ratio = 0.309x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:32.635 -- System time = 15.051 -- Game time = 4.650 -- Ratio = 0.309x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:32.750 -- System time = 15.166 -- Game time = 4.700 -- Ratio = 0.310x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:32.896 -- System time = 15.312 -- Game time = 4.750 -- Ratio = 0.310x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:33.019 -- System time = 15.435 -- Game time = 4.800 -- Ratio = 0.311x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:33.167 -- System time = 15.583 -- Game time = 4.850 -- Ratio = 0.311x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:33.297 -- System time = 15.713 -- Game time = 4.900 -- Ratio = 0.312x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:33.427 -- System time = 15.843 -- Game time = 4.950 -- Ratio = 0.312x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:33.515 -- System time = 15.932 -- Game time = 5.000 -- Ratio = 0.314x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:33.625 -- System time = 16.041 -- Game time = 5.050 -- Ratio = 0.315x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:33.786 -- System time = 16.202 -- Game time = 5.100 -- Ratio = 0.315x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:33.901 -- System time = 16.317 -- Game time = 5.150 -- Ratio = 0.316x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:34.027 -- System time = 16.443 -- Game time = 5.200 -- Ratio = 0.316x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:34.165 -- System time = 16.582 -- Game time = 5.250 -- Ratio = 0.317x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:34.295 -- System time = 16.711 -- Game time = 5.300 -- Ratio = 0.317x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:34.443 -- System time = 16.859 -- Game time = 5.350 -- Ratio = 0.317x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:34.547 -- System time = 16.963 -- Game time = 5.400 -- Ratio = 0.318x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:34.687 -- System time = 17.103 -- Game time = 5.450 -- Ratio = 0.319x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:34.805 -- System time = 17.221 -- Game time = 5.500 -- Ratio = 0.319x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:34.928 -- System time = 17.344 -- Game time = 5.550 -- Ratio = 0.320x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:35.071 -- System time = 17.487 -- Game time = 5.600 -- Ratio = 0.320x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:35.216 -- System time = 17.632 -- Game time = 5.650 -- Ratio = 0.320x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:35.343 -- System time = 17.759 -- Game time = 5.700 -- Ratio = 0.321x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:35.460 -- System time = 17.876 -- Game time = 5.750 -- Ratio = 0.322x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:35.577 -- System time = 17.993 -- Game time = 5.800 -- Ratio = 0.322x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:35.721 -- System time = 18.137 -- Game time = 5.850 -- Ratio = 0.323x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:35.837 -- System time = 18.253 -- Game time = 5.900 -- Ratio = 0.323x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:35.962 -- System time = 18.378 -- Game time = 5.950 -- Ratio = 0.324x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:36.108 -- System time = 18.524 -- Game time = 6.000 -- Ratio = 0.324x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:36.247 -- System time = 18.663 -- Game time = 6.050 -- Ratio = 0.324x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:36.383 -- System time = 18.799 -- Game time = 6.100 -- Ratio = 0.324x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:36.516 -- System time = 18.932 -- Game time = 6.150 -- Ratio = 0.325x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:36.633 -- System time = 19.049 -- Game time = 6.200 -- Ratio = 0.325x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:36.769 -- System time = 19.185 -- Game time = 6.250 -- Ratio = 0.326x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:36.899 -- System time = 19.315 -- Game time = 6.300 -- Ratio = 0.326x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:37.065 -- System time = 19.481 -- Game time = 6.350 -- Ratio = 0.326x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:37.193 -- System time = 19.609 -- Game time = 6.400 -- Ratio = 0.326x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:37.330 -- System time = 19.746 -- Game time = 6.450 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:37.452 -- System time = 19.868 -- Game time = 6.500 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:37.566 -- System time = 19.982 -- Game time = 6.550 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:37.729 -- System time = 20.145 -- Game time = 6.600 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:37.876 -- System time = 20.292 -- Game time = 6.650 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:38.007 -- System time = 20.423 -- Game time = 6.700 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:38.161 -- System time = 20.577 -- Game time = 6.750 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:38.298 -- System time = 20.714 -- Game time = 6.800 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:38.459 -- System time = 20.875 -- Game time = 6.850 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:38.603 -- System time = 21.019 -- Game time = 6.900 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:38.753 -- System time = 21.169 -- Game time = 6.950 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:38.903 -- System time = 21.319 -- Game time = 7.000 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:39.039 -- System time = 21.455 -- Game time = 7.050 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:39.188 -- System time = 21.604 -- Game time = 7.100 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:39.344 -- System time = 21.760 -- Game time = 7.150 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:39.477 -- System time = 21.893 -- Game time = 7.200 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:39.621 -- System time = 22.037 -- Game time = 7.250 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:39.788 -- System time = 22.204 -- Game time = 7.300 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:39.977 -- System time = 22.393 -- Game time = 7.350 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:40.125 -- System time = 22.541 -- Game time = 7.400 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:40.266 -- System time = 22.682 -- Game time = 7.450 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:40.411 -- System time = 22.827 -- Game time = 7.500 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:40.577 -- System time = 22.993 -- Game time = 7.550 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:40.742 -- System time = 23.158 -- Game time = 7.600 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:40.898 -- System time = 23.314 -- Game time = 7.650 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:41.076 -- System time = 23.492 -- Game time = 7.700 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:41.217 -- System time = 23.633 -- Game time = 7.750 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:41.367 -- System time = 23.783 -- Game time = 7.800 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:41.555 -- System time = 23.971 -- Game time = 7.850 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:41.708 -- System time = 24.124 -- Game time = 7.900 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:41.843 -- System time = 24.259 -- Game time = 7.950 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:42.029 -- System time = 24.445 -- Game time = 8.000 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:42.173 -- System time = 24.589 -- Game time = 8.050 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:42.331 -- System time = 24.747 -- Game time = 8.100 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:42.483 -- System time = 24.899 -- Game time = 8.150 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:42.628 -- System time = 25.044 -- Game time = 8.200 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:42.778 -- System time = 25.194 -- Game time = 8.250 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:42.942 -- System time = 25.358 -- Game time = 8.300 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:43.110 -- System time = 25.526 -- Game time = 8.350 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:43.242 -- System time = 25.658 -- Game time = 8.400 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:43.380 -- System time = 25.796 -- Game time = 8.450 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:43.521 -- System time = 25.937 -- Game time = 8.500 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:43.650 -- System time = 26.066 -- Game time = 8.550 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:43.838 -- System time = 26.254 -- Game time = 8.600 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:43.986 -- System time = 26.402 -- Game time = 8.650 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:44.163 -- System time = 26.579 -- Game time = 8.700 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:44.302 -- System time = 26.718 -- Game time = 8.750 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:44.440 -- System time = 26.856 -- Game time = 8.800 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:44.631 -- System time = 27.047 -- Game time = 8.850 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:44.779 -- System time = 27.195 -- Game time = 8.900 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:44.929 -- System time = 27.345 -- Game time = 8.950 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:45.070 -- System time = 27.486 -- Game time = 9.000 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:45.272 -- System time = 27.688 -- Game time = 9.050 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:45.438 -- System time = 27.854 -- Game time = 9.100 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:45.588 -- System time = 28.004 -- Game time = 9.150 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:45.741 -- System time = 28.157 -- Game time = 9.200 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:45.896 -- System time = 28.312 -- Game time = 9.250 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:46.019 -- System time = 28.435 -- Game time = 9.300 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:46.194 -- System time = 28.610 -- Game time = 9.350 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:46.326 -- System time = 28.742 -- Game time = 9.400 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:46.459 -- System time = 28.875 -- Game time = 9.450 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:46.612 -- System time = 29.028 -- Game time = 9.500 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:46.761 -- System time = 29.177 -- Game time = 9.550 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:46.954 -- System time = 29.370 -- Game time = 9.600 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:47.102 -- System time = 29.518 -- Game time = 9.650 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:47.257 -- System time = 29.673 -- Game time = 9.700 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:47.396 -- System time = 29.812 -- Game time = 9.750 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:47.522 -- System time = 29.938 -- Game time = 9.800 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:47.695 -- System time = 30.111 -- Game time = 9.850 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:47.850 -- System time = 30.266 -- Game time = 9.900 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:47.989 -- System time = 30.405 -- Game time = 9.950 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:48.132 -- System time = 30.548 -- Game time = 10.000 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:48.281 -- System time = 30.697 -- Game time = 10.050 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:48.466 -- System time = 30.882 -- Game time = 10.100 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:48.608 -- System time = 31.024 -- Game time = 10.150 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:48.746 -- System time = 31.162 -- Game time = 10.200 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:48.872 -- System time = 31.288 -- Game time = 10.250 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:49.000 -- System time = 31.416 -- Game time = 10.300 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:49.145 -- System time = 31.561 -- Game time = 10.350 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:49.286 -- System time = 31.702 -- Game time = 10.400 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:49.460 -- System time = 31.876 -- Game time = 10.450 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:49.612 -- System time = 32.028 -- Game time = 10.500 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:49.732 -- System time = 32.148 -- Game time = 10.550 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:49.880 -- System time = 32.296 -- Game time = 10.600 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:50.051 -- System time = 32.467 -- Game time = 10.650 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:50.211 -- System time = 32.627 -- Game time = 10.700 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:50.336 -- System time = 32.752 -- Game time = 10.750 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:50.527 -- System time = 32.943 -- Game time = 10.800 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:50.715 -- System time = 33.131 -- Game time = 10.850 -- Ratio = 0.327x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:50.846 -- System time = 33.262 -- Game time = 10.900 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:50.951 -- System time = 33.367 -- Game time = 10.950 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:51.079 -- System time = 33.495 -- Game time = 11.000 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:51.231 -- System time = 33.647 -- Game time = 11.050 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:51.395 -- System time = 33.811 -- Game time = 11.100 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:51.564 -- System time = 33.980 -- Game time = 11.150 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:51.699 -- System time = 34.115 -- Game time = 11.200 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:51.875 -- System time = 34.291 -- Game time = 11.250 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:52.008 -- System time = 34.424 -- Game time = 11.300 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:52.208 -- System time = 34.624 -- Game time = 11.350 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:52.347 -- System time = 34.763 -- Game time = 11.400 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:52.476 -- System time = 34.892 -- Game time = 11.450 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:52.630 -- System time = 35.046 -- Game time = 11.500 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:52.760 -- System time = 35.176 -- Game time = 11.550 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:52.952 -- System time = 35.368 -- Game time = 11.600 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:53.129 -- System time = 35.545 -- Game time = 11.650 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:53.262 -- System time = 35.678 -- Game time = 11.700 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:53.403 -- System time = 35.819 -- Game time = 11.750 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:53.565 -- System time = 35.981 -- Game time = 11.800 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:53.746 -- System time = 36.162 -- Game time = 11.850 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:53.895 -- System time = 36.311 -- Game time = 11.900 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:53.996 -- System time = 36.412 -- Game time = 11.950 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:54.134 -- System time = 36.550 -- Game time = 12.000 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:54.272 -- System time = 36.688 -- Game time = 12.050 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:54.444 -- System time = 36.860 -- Game time = 12.100 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:54.641 -- System time = 37.057 -- Game time = 12.150 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:54.789 -- System time = 37.205 -- Game time = 12.200 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:54.934 -- System time = 37.350 -- Game time = 12.250 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:55.078 -- System time = 37.494 -- Game time = 12.300 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:55.219 -- System time = 37.635 -- Game time = 12.350 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:55.341 -- System time = 37.757 -- Game time = 12.400 -- Ratio = 0.328x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:55.483 -- System time = 37.899 -- Game time = 12.450 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:55.623 -- System time = 38.039 -- Game time = 12.500 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:55.774 -- System time = 38.190 -- Game time = 12.550 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:55.915 -- System time = 38.331 -- Game time = 12.600 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:56.059 -- System time = 38.475 -- Game time = 12.650 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:56.196 -- System time = 38.612 -- Game time = 12.700 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:56.368 -- System time = 38.784 -- Game time = 12.750 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:56.504 -- System time = 38.920 -- Game time = 12.800 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:56.678 -- System time = 39.094 -- Game time = 12.850 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:56.814 -- System time = 39.230 -- Game time = 12.900 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:56.947 -- System time = 39.363 -- Game time = 12.950 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:57.080 -- System time = 39.496 -- Game time = 13.000 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:57.206 -- System time = 39.622 -- Game time = 13.050 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:57.372 -- System time = 39.788 -- Game time = 13.100 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:57.502 -- System time = 39.918 -- Game time = 13.150 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:57.649 -- System time = 40.065 -- Game time = 13.200 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:57.814 -- System time = 40.230 -- Game time = 13.250 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:57.959 -- System time = 40.375 -- Game time = 13.300 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:58.104 -- System time = 40.520 -- Game time = 13.350 -- Ratio = 0.329x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:58.245 -- System time = 40.661 -- Game time = 13.400 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:58.395 -- System time = 40.811 -- Game time = 13.450 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:58.538 -- System time = 40.954 -- Game time = 13.500 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:58.676 -- System time = 41.092 -- Game time = 13.550 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:58.827 -- System time = 41.243 -- Game time = 13.600 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:58.959 -- System time = 41.375 -- Game time = 13.650 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:59.130 -- System time = 41.547 -- Game time = 13.700 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:59.249 -- System time = 41.665 -- Game time = 13.750 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:59.387 -- System time = 41.803 -- Game time = 13.800 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:59.535 -- System time = 41.951 -- Game time = 13.850 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:59.662 -- System time = 42.078 -- Game time = 13.900 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:59.804 -- System time = 42.220 -- Game time = 13.950 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:17:59.972 -- System time = 42.388 -- Game time = 14.000 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:00.115 -- System time = 42.531 -- Game time = 14.050 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:00.286 -- System time = 42.702 -- Game time = 14.100 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:00.428 -- System time = 42.844 -- Game time = 14.150 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:00.571 -- System time = 42.987 -- Game time = 14.200 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:00.714 -- System time = 43.130 -- Game time = 14.250 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:00.866 -- System time = 43.282 -- Game time = 14.300 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:01.037 -- System time = 43.453 -- Game time = 14.350 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:01.170 -- System time = 43.586 -- Game time = 14.400 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:01.321 -- System time = 43.737 -- Game time = 14.450 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:01.460 -- System time = 43.876 -- Game time = 14.500 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:01.597 -- System time = 44.013 -- Game time = 14.550 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:01.763 -- System time = 44.179 -- Game time = 14.600 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:01.907 -- System time = 44.323 -- Game time = 14.650 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:02.090 -- System time = 44.506 -- Game time = 14.700 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:02.237 -- System time = 44.653 -- Game time = 14.750 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:02.404 -- System time = 44.820 -- Game time = 14.800 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:02.540 -- System time = 44.956 -- Game time = 14.850 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:02.673 -- System time = 45.089 -- Game time = 14.900 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:02.811 -- System time = 45.227 -- Game time = 14.950 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:02.947 -- System time = 45.363 -- Game time = 15.000 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:03.138 -- System time = 45.554 -- Game time = 15.050 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:03.299 -- System time = 45.715 -- Game time = 15.100 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:03.437 -- System time = 45.853 -- Game time = 15.150 -- Ratio = 0.330x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:03.569 -- System time = 45.985 -- Game time = 15.200 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:03.714 -- System time = 46.130 -- Game time = 15.250 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:03.848 -- System time = 46.264 -- Game time = 15.300 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:04.024 -- System time = 46.440 -- Game time = 15.350 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:04.156 -- System time = 46.572 -- Game time = 15.400 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:04.296 -- System time = 46.712 -- Game time = 15.450 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:04.422 -- System time = 46.838 -- Game time = 15.500 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:04.559 -- System time = 46.975 -- Game time = 15.550 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:04.696 -- System time = 47.112 -- Game time = 15.600 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:04.828 -- System time = 47.244 -- Game time = 15.650 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:04.959 -- System time = 47.375 -- Game time = 15.700 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:05.100 -- System time = 47.516 -- Game time = 15.750 -- Ratio = 0.331x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:05.221 -- System time = 47.637 -- Game time = 15.800 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:05.396 -- System time = 47.812 -- Game time = 15.850 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:05.531 -- System time = 47.947 -- Game time = 15.900 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:05.668 -- System time = 48.084 -- Game time = 15.950 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:05.821 -- System time = 48.237 -- Game time = 16.000 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:05.971 -- System time = 48.387 -- Game time = 16.050 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:06.127 -- System time = 48.543 -- Game time = 16.100 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:06.277 -- System time = 48.693 -- Game time = 16.150 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:06.419 -- System time = 48.835 -- Game time = 16.200 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:06.545 -- System time = 48.961 -- Game time = 16.250 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:06.688 -- System time = 49.104 -- Game time = 16.300 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:06.857 -- System time = 49.273 -- Game time = 16.350 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:06.999 -- System time = 49.415 -- Game time = 16.400 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:07.157 -- System time = 49.573 -- Game time = 16.450 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:07.330 -- System time = 49.746 -- Game time = 16.500 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:07.450 -- System time = 49.866 -- Game time = 16.550 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:07.598 -- System time = 50.014 -- Game time = 16.600 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:07.753 -- System time = 50.169 -- Game time = 16.650 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:07.903 -- System time = 50.319 -- Game time = 16.700 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:08.045 -- System time = 50.461 -- Game time = 16.750 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:08.170 -- System time = 50.586 -- Game time = 16.800 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:08.360 -- System time = 50.776 -- Game time = 16.850 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:08.490 -- System time = 50.906 -- Game time = 16.900 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:08.619 -- System time = 51.035 -- Game time = 16.950 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:08.756 -- System time = 51.172 -- Game time = 17.000 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:08.910 -- System time = 51.326 -- Game time = 17.050 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:09.084 -- System time = 51.500 -- Game time = 17.100 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:09.225 -- System time = 51.641 -- Game time = 17.150 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:09.401 -- System time = 51.817 -- Game time = 17.200 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:09.530 -- System time = 51.946 -- Game time = 17.250 -- Ratio = 0.332x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:15.062 -- System time = 57.478 -- Game time = 17.300 -- Ratio = 0.301x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:20.777 -- System time = 63.193 -- Game time = 17.350 -- Ratio = 0.275x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:21.129 -- System time = 63.545 -- Game time = 17.400 -- Ratio = 0.274x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:21.317 -- System time = 63.733 -- Game time = 17.450 -- Ratio = 0.274x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:21.595 -- System time = 64.011 -- Game time = 17.500 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:21.796 -- System time = 64.212 -- Game time = 17.550 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:22.001 -- System time = 64.417 -- Game time = 17.600 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:22.178 -- System time = 64.594 -- Game time = 17.650 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:22.381 -- System time = 64.797 -- Game time = 17.700 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:22.577 -- System time = 64.993 -- Game time = 17.750 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:22.761 -- System time = 65.177 -- Game time = 17.800 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:23.029 -- System time = 65.445 -- Game time = 17.850 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:23.201 -- System time = 65.617 -- Game time = 17.900 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:23.363 -- System time = 65.779 -- Game time = 17.950 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:23.547 -- System time = 65.963 -- Game time = 18.000 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:23.726 -- System time = 66.142 -- Game time = 18.050 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:23.966 -- System time = 66.382 -- Game time = 18.100 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:24.146 -- System time = 66.562 -- Game time = 18.150 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:24.301 -- System time = 66.717 -- Game time = 18.200 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:24.464 -- System time = 66.880 -- Game time = 18.250 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:24.659 -- System time = 67.075 -- Game time = 18.300 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:24.844 -- System time = 67.260 -- Game time = 18.350 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:25.048 -- System time = 67.464 -- Game time = 18.400 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:25.225 -- System time = 67.641 -- Game time = 18.450 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:25.401 -- System time = 67.817 -- Game time = 18.500 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:25.558 -- System time = 67.974 -- Game time = 18.550 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:25.760 -- System time = 68.176 -- Game time = 18.600 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:25.983 -- System time = 68.399 -- Game time = 18.650 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:26.158 -- System time = 68.574 -- Game time = 18.700 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:26.326 -- System time = 68.742 -- Game time = 18.750 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:26.508 -- System time = 68.924 -- Game time = 18.800 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:26.725 -- System time = 69.141 -- Game time = 18.850 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:26.867 -- System time = 69.283 -- Game time = 18.900 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:27.106 -- System time = 69.522 -- Game time = 18.950 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:27.243 -- System time = 69.659 -- Game time = 19.000 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:27.419 -- System time = 69.835 -- Game time = 19.050 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:27.587 -- System time = 70.003 -- Game time = 19.100 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:27.757 -- System time = 70.173 -- Game time = 19.150 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:27.916 -- System time = 70.332 -- Game time = 19.200 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:28.092 -- System time = 70.508 -- Game time = 19.250 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:28.268 -- System time = 70.684 -- Game time = 19.300 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:28.465 -- System time = 70.881 -- Game time = 19.350 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:28.629 -- System time = 71.045 -- Game time = 19.400 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:28.812 -- System time = 71.228 -- Game time = 19.450 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:28.966 -- System time = 71.382 -- Game time = 19.500 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:29.183 -- System time = 71.599 -- Game time = 19.550 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:29.397 -- System time = 71.813 -- Game time = 19.600 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:29.537 -- System time = 71.953 -- Game time = 19.650 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:29.716 -- System time = 72.132 -- Game time = 19.700 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:29.866 -- System time = 72.282 -- Game time = 19.750 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:30.058 -- System time = 72.474 -- Game time = 19.800 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:30.280 -- System time = 72.696 -- Game time = 19.850 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:30.456 -- System time = 72.872 -- Game time = 19.900 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:30.641 -- System time = 73.057 -- Game time = 19.950 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:30.806 -- System time = 73.222 -- Game time = 20.000 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:30.993 -- System time = 73.409 -- Game time = 20.050 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:31.185 -- System time = 73.601 -- Game time = 20.100 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:31.361 -- System time = 73.778 -- Game time = 20.150 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:31.517 -- System time = 73.933 -- Game time = 20.200 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:31.662 -- System time = 74.078 -- Game time = 20.250 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:31.843 -- System time = 74.259 -- Game time = 20.300 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:32.047 -- System time = 74.463 -- Game time = 20.350 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:32.235 -- System time = 74.651 -- Game time = 20.400 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:32.399 -- System time = 74.815 -- Game time = 20.450 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:32.547 -- System time = 74.963 -- Game time = 20.500 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:32.727 -- System time = 75.143 -- Game time = 20.550 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:32.930 -- System time = 75.346 -- Game time = 20.600 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:33.102 -- System time = 75.518 -- Game time = 20.650 -- Ratio = 0.273x
+=== [Agent] -- Wallclock = 2026-10-27 16:18:33.292 -- System time = 75.708 -- Game time = 20.700 -- Ratio = 0.273x
+[1m> Stopping the route[0m
+
+[1m========= Results of RouteScenario_3514 (repetition 0) ------ [91mFAILURE[0m [1m=========[0m
+
+╒═══════════════════════╤═════════════════════╕
+│ Start Time            │ 2026-10-27 16:17:17 │
+├───────────────────────┼─────────────────────┤
+│ End Time              │ 2026-10-27 16:18:33 │
+├───────────────────────┼─────────────────────┤
+│ System Time           │ 76.29s              │
+├───────────────────────┼─────────────────────┤
+│ Game Time             │ 20.7s               │
+├───────────────────────┼─────────────────────┤
+│ Ratio (Game / System) │ 0.271               │
+╘═══════════════════════╧═════════════════════╛
+
+╒═══════════════════════╤═════════╤══════════╕
+│ Criterion             │ Result  │ Value    │
+├───────────────────────┼─────────┼──────────┤
+│ RouteCompletionTest   │ [92mSUCCESS[0m │ 100 %    │
+├───────────────────────┼─────────┼──────────┤
+│ OutsideRouteLanesTest │ [92mSUCCESS[0m │ 0 %      │
+├───────────────────────┼─────────┼──────────┤
+│ CollisionTest         │ [92mSUCCESS[0m │ 0 times  │
+├───────────────────────┼─────────┼──────────┤
+│ RunningRedLightTest   │ [92mSUCCESS[0m │ 0 times  │
+├───────────────────────┼─────────┼──────────┤
+│ RunningStopTest       │ [92mSUCCESS[0m │ 0 times  │
+├───────────────────────┼─────────┼──────────┤
+│ MinSpeedTest          │ [91mFAILURE[0m │ 101.92 % │
+├───────────────────────┼─────────┼──────────┤
+│ InRouteTest           │ [92mSUCCESS[0m │          │
+├───────────────────────┼─────────┼──────────┤
+│ AgentBlockedTest      │ [92mSUCCESS[0m │          │
+├───────────────────────┼─────────┼──────────┤
+│ ScenarioTimeoutTest   │ [92mSUCCESS[0m │ 0 times  │
+├───────────────────────┼─────────┼──────────┤
+│ Timeout               │ [92mSUCCESS[0m │          │
+╘═══════════════════════╧═════════╧══════════╛
+
+[1m> Registering the route statistics[0m
+False
+cost time=247.3761646747589
+[1m> Registering the global statistics[0m

@@ -1,0 +1,991 @@
+220 routes, 3 jobs, from 2026-10-27 05:29:31
+== bench2drive_00 ParkingCutIn, PDM-Lite, job 0 (attempt 1/2)  05:29:31  ->  /home/harsh/b2d_results/pdm_lite/00_ParkingCutIn
+== bench2drive_01 ParkedObstacle, PDM-Lite, job 1 (attempt 1/2)  05:29:51  ->  /home/harsh/b2d_results/pdm_lite/01_ParkedObstacle
+== bench2drive_02 HazardAtSideLane: done already
+== bench2drive_03 HazardAtSideLane, PDM-Lite, job 2 (attempt 1/2)  05:30:11  ->  /home/harsh/b2d_results/pdm_lite/03_HazardAtSideLane
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.9 s in 55 s wall time, route length 133 m
+== bench2drive_04 ConstructionObstacleTwoWays, PDM-Lite, job 0 (attempt 1/2)  05:33:03  ->  /home/harsh/b2d_results/pdm_lite/04_ConstructionObstacleTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 21.4 s in 63 s wall time, route length 132 m
+== bench2drive_05 ConstructionObstacleTwoWays, PDM-Lite, job 1 (attempt 1/2)  05:33:22  ->  /home/harsh/b2d_results/pdm_lite/05_ConstructionObstacleTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 30.6 s in 72 s wall time, route length 132 m
+== bench2drive_06 AccidentTwoWays, PDM-Lite, job 0 (attempt 1/2)  05:36:50  ->  /home/harsh/b2d_results/pdm_lite/06_AccidentTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 30.8 s in 66 s wall time, route length 133 m
+== bench2drive_07 ParkingExit, PDM-Lite, job 1 (attempt 1/2)  05:37:01  ->  /home/harsh/b2d_results/pdm_lite/07_ParkingExit
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 21.8 s in 69 s wall time, route length 133 m
+== bench2drive_08 SignalizedJunctionRightTurn, PDM-Lite, job 1 (attempt 1/2)  05:40:49  ->  /home/harsh/b2d_results/pdm_lite/08_SignalizedJunctionRightTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 39.7 s in 96 s wall time, route length 133 m
+== bench2drive_09 OppositeVehicleRunningRedLight, PDM-Lite, job 0 (attempt 1/2)  05:41:03  ->  /home/harsh/b2d_results/pdm_lite/09_OppositeVehicleRunningRedLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 11.3 s in 32 s wall time, route length 79 m
+== bench2drive_10 NonSignalizedJunctionLeftTurn, PDM-Lite, job 1 (attempt 1/2)  05:44:04  ->  /home/harsh/b2d_results/pdm_lite/10_NonSignalizedJunctionLeftTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 9.0 s in 34 s wall time, route length 83 m
+== bench2drive_11 NonSignalizedJunctionLeftTurn, PDM-Lite, job 0 (attempt 1/2)  05:44:18  ->  /home/harsh/b2d_results/pdm_lite/11_NonSignalizedJunctionLeftTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.1 s in 46 s wall time, route length 79 m
+== bench2drive_12 NonSignalizedJunctionLeftTurn, PDM-Lite, job 1 (attempt 1/2)  05:47:21  ->  /home/harsh/b2d_results/pdm_lite/12_NonSignalizedJunctionLeftTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.0 s in 41 s wall time, route length 79 m
+== bench2drive_13 NonSignalizedJunctionRightTurn, PDM-Lite, job 0 (attempt 1/2)  05:47:32  ->  /home/harsh/b2d_results/pdm_lite/13_NonSignalizedJunctionRightTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.4 s in 28 s wall time, route length 76 m
+== bench2drive_14 OppositeVehicleTakingPriority, PDM-Lite, job 1 (attempt 1/2)  05:50:22  ->  /home/harsh/b2d_results/pdm_lite/14_OppositeVehicleTakingPriority
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.3 s in 32 s wall time, route length 72 m
+== bench2drive_15 OppositeVehicleTakingPriority, PDM-Lite, job 0 (attempt 1/2)  05:50:36  ->  /home/harsh/b2d_results/pdm_lite/15_OppositeVehicleTakingPriority
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.3 s in 34 s wall time, route length 77 m
+== bench2drive_16 OppositeVehicleTakingPriority, PDM-Lite, job 1 (attempt 1/2)  05:53:27  ->  /home/harsh/b2d_results/pdm_lite/16_OppositeVehicleTakingPriority
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.5 s in 40 s wall time, route length 80 m
+== bench2drive_17 VehicleTurningRoute, PDM-Lite, job 0 (attempt 1/2)  05:53:50  ->  /home/harsh/b2d_results/pdm_lite/17_VehicleTurningRoute
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.3 s in 45 s wall time, route length 78 m
+== bench2drive_18 VehicleTurningRoutePedestrian, PDM-Lite, job 1 (attempt 1/2)  05:56:47  ->  /home/harsh/b2d_results/pdm_lite/18_VehicleTurningRoutePedestrian
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 23.9 s in 71 s wall time, route length 74 m
+== bench2drive_19 EnterActorFlow, PDM-Lite, job 0 (attempt 1/2)  05:57:42  ->  /home/harsh/b2d_results/pdm_lite/19_EnterActorFlow
+scripts/run_pdm_lite_route.sh: line 75: 30264 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 3600 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+== bench2drive_19 EnterActorFlow, PDM-Lite, job 0 (attempt 2/2)  06:00:14  ->  /home/harsh/b2d_results/pdm_lite/19_EnterActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 21.8 s in 54 s wall time, route length 75 m
+== bench2drive_20 BlockedIntersection, PDM-Lite, job 1 (attempt 1/2)  06:00:19  ->  /home/harsh/b2d_results/pdm_lite/20_BlockedIntersection
+scripts/run_pdm_lite_route.sh: line 75: 30555 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 3600 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/19_EnterActorFlow/leaderboard.log
+== bench2drive_21 BlockedIntersection, PDM-Lite, job 0 (attempt 1/2)  06:02:45  ->  /home/harsh/b2d_results/pdm_lite/21_BlockedIntersection
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 22.3 s in 55 s wall time, route length 73 m
+== bench2drive_22 MergerIntoSlowTraffic, PDM-Lite, job 1 (attempt 1/2)  06:03:48  ->  /home/harsh/b2d_results/pdm_lite/22_MergerIntoSlowTraffic
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 14.4 s in 28 s wall time, route length 137 m
+== bench2drive_23 MergerIntoSlowTraffic, PDM-Lite, job 1 (attempt 1/2)  06:06:46  ->  /home/harsh/b2d_results/pdm_lite/23_MergerIntoSlowTraffic
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 60.9 s in 217 s wall time, route length 72 m
+== bench2drive_24 HighwayCutIn, PDM-Lite, job 0 (attempt 1/2)  06:09:10  ->  /home/harsh/b2d_results/pdm_lite/24_HighwayCutIn
+scripts/run_pdm_lite_route.sh: line 75: 31974 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 3600 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+== bench2drive_23 MergerIntoSlowTraffic, PDM-Lite, job 1 (attempt 2/2)  06:09:16  ->  /home/harsh/b2d_results/pdm_lite/23_MergerIntoSlowTraffic
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 9.1 s in 24 s wall time, route length 105 m
+== bench2drive_25 VanillaSignalizedTurnEncounterRedLight, PDM-Lite, job 0 (attempt 1/2)  06:11:53  ->  /home/harsh/b2d_results/pdm_lite/25_VanillaSignalizedTurnEncounterRedLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 57.5 s in 161 s wall time, route length 65 m
+== bench2drive_26 VanillaNonSignalizedTurn, PDM-Lite, job 0 (attempt 1/2)  06:16:59  ->  /home/harsh/b2d_results/pdm_lite/26_VanillaNonSignalizedTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 6.0 s in 13 s wall time, route length 65 m
+== bench2drive_27 VanillaNonSignalizedTurn, PDM-Lite, job 0 (attempt 1/2)  06:19:39  ->  /home/harsh/b2d_results/pdm_lite/27_VanillaNonSignalizedTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 6.0 s in 14 s wall time, route length 66 m
+== bench2drive_28 VanillaNonSignalizedTurn, PDM-Lite, job 0 (attempt 1/2)  06:22:16  ->  /home/harsh/b2d_results/pdm_lite/28_VanillaNonSignalizedTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 6.2 s in 11 s wall time, route length 67 m
+== bench2drive_29 VanillaNonSignalizedTurnEncounterStopsign, PDM-Lite, job 0 (attempt 1/2)  06:24:45  ->  /home/harsh/b2d_results/pdm_lite/29_VanillaNonSignalizedTurnEncounterStopsign
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.1 s in 21 s wall time, route length 57 m
+== bench2drive_30 ConstructionObstacle, PDM-Lite, job 0 (attempt 1/2)  06:27:24  ->  /home/harsh/b2d_results/pdm_lite/30_ConstructionObstacle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 14.6 s in 27 s wall time, route length 134 m
+== bench2drive_31 ConstructionObstacle, PDM-Lite, job 0 (attempt 1/2)  06:30:09  ->  /home/harsh/b2d_results/pdm_lite/31_ConstructionObstacle
+== bench2drive_03 HazardAtSideLane, PDM-Lite, job 2 (attempt 2/2)  06:30:13  ->  /home/harsh/b2d_results/pdm_lite/03_HazardAtSideLane
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.8 s in 49 s wall time, route length 132 m
+== bench2drive_32 Accident, PDM-Lite, job 0 (attempt 1/2)  06:33:21  ->  /home/harsh/b2d_results/pdm_lite/32_Accident
+scripts/run_pdm_lite_route.sh: line 75: 36388 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 3600 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+== bench2drive_32 Accident, PDM-Lite, job 0 (attempt 2/2)  06:35:35  ->  /home/harsh/b2d_results/pdm_lite/32_Accident
+scripts/run_pdm_lite_route.sh: line 75: 36572 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 3600 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/32_Accident/leaderboard.log
+== bench2drive_33 Accident, PDM-Lite, job 0 (attempt 1/2)  06:37:50  ->  /home/harsh/b2d_results/pdm_lite/33_Accident
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 20.9 s in 62 s wall time, route length 133 m
+== bench2drive_34 ParkedObstacle, PDM-Lite, job 0 (attempt 1/2)  06:41:14  ->  /home/harsh/b2d_results/pdm_lite/34_ParkedObstacle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 20.9 s in 45 s wall time, route length 132 m
+== bench2drive_35 ConstructionObstacleTwoWays, PDM-Lite, job 0 (attempt 1/2)  06:44:17  ->  /home/harsh/b2d_results/pdm_lite/35_ConstructionObstacleTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 30.6 s in 59 s wall time, route length 132 m
+== bench2drive_36 AccidentTwoWays, PDM-Lite, job 0 (attempt 1/2)  06:47:37  ->  /home/harsh/b2d_results/pdm_lite/36_AccidentTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 48.2 s in 121 s wall time, route length 103 m
+== bench2drive_37 ParkedObstacleTwoWays, PDM-Lite, job 0 (attempt 1/2)  06:52:09  ->  /home/harsh/b2d_results/pdm_lite/37_ParkedObstacleTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 29.6 s in 65 s wall time, route length 133 m
+== bench2drive_38 ParkedObstacleTwoWays, PDM-Lite, job 0 (attempt 1/2)  06:55:42  ->  /home/harsh/b2d_results/pdm_lite/38_ParkedObstacleTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 25.9 s in 51 s wall time, route length 113 m
+== bench2drive_39 StaticCutIn, PDM-Lite, job 0 (attempt 1/2)  06:58:51  ->  /home/harsh/b2d_results/pdm_lite/39_StaticCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.4 s in 36 s wall time, route length 133 m
+== bench2drive_40 StaticCutIn, PDM-Lite, job 0 (attempt 1/2)  07:01:45  ->  /home/harsh/b2d_results/pdm_lite/40_StaticCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.7 s in 37 s wall time, route length 133 m
+== bench2drive_41 InvadingTurn, PDM-Lite, job 0 (attempt 1/2)  07:04:42  ->  /home/harsh/b2d_results/pdm_lite/41_InvadingTurn
+scripts/run_pdm_lite_route.sh: line 75: 40811 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 3600 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+== bench2drive_41 InvadingTurn, PDM-Lite, job 0 (attempt 2/2)  07:07:01  ->  /home/harsh/b2d_results/pdm_lite/41_InvadingTurn
+scripts/run_pdm_lite_route.sh: line 75: 40999 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 3600 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/23_MergerIntoSlowTraffic/leaderboard.log
+== bench2drive_42 InvadingTurn, PDM-Lite, job 1 (attempt 1/2)  07:09:19  ->  /home/harsh/b2d_results/pdm_lite/42_InvadingTurn
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/41_InvadingTurn/leaderboard.log
+== bench2drive_43 OppositeVehicleRunningRedLight, PDM-Lite, job 0 (attempt 1/2)  07:09:21  ->  /home/harsh/b2d_results/pdm_lite/43_OppositeVehicleRunningRedLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.1 s in 33 s wall time, route length 77 m
+== bench2drive_44 OppositeVehicleRunningRedLight, PDM-Lite, job 0 (attempt 1/2)  07:12:20  ->  /home/harsh/b2d_results/pdm_lite/44_OppositeVehicleRunningRedLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.6 s in 27 s wall time, route length 83 m
+== bench2drive_45 NonSignalizedJunctionLeftTurn, PDM-Lite, job 0 (attempt 1/2)  07:15:09  ->  /home/harsh/b2d_results/pdm_lite/45_NonSignalizedJunctionLeftTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.6 s in 48 s wall time, route length 79 m
+== bench2drive_46 NonSignalizedJunctionRightTurn, PDM-Lite, job 0 (attempt 1/2)  07:18:19  ->  /home/harsh/b2d_results/pdm_lite/46_NonSignalizedJunctionRightTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 7.3 s in 19 s wall time, route length 83 m
+== bench2drive_47 OppositeVehicleTakingPriority, PDM-Lite, job 0 (attempt 1/2)  07:21:02  ->  /home/harsh/b2d_results/pdm_lite/47_OppositeVehicleTakingPriority
+- status: Completed
+- driving score 60.00, route completion 100.0 %, infraction penalty 0.60
+- simulated 14.2 s in 31 s wall time, route length 78 m
+== bench2drive_48 VehicleTurningRoute, PDM-Lite, job 0 (attempt 1/2)  07:23:57  ->  /home/harsh/b2d_results/pdm_lite/48_VehicleTurningRoute
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 23.6 s in 78 s wall time, route length 74 m
+== bench2drive_49 BlockedIntersection, PDM-Lite, job 0 (attempt 1/2)  07:27:44  ->  /home/harsh/b2d_results/pdm_lite/49_BlockedIntersection
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/03_HazardAtSideLane/leaderboard.log
+== bench2drive_50 MergerIntoSlowTraffic, PDM-Lite, job 2 (attempt 1/2)  07:30:15  ->  /home/harsh/b2d_results/pdm_lite/50_MergerIntoSlowTraffic
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 19.6 s in 52 s wall time, route length 74 m
+== bench2drive_51 HighwayCutIn, PDM-Lite, job 0 (attempt 1/2)  07:30:55  ->  /home/harsh/b2d_results/pdm_lite/51_HighwayCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.0 s in 34 s wall time, route length 137 m
+== bench2drive_52 HighwayCutIn, PDM-Lite, job 0 (attempt 1/2)  07:33:50  ->  /home/harsh/b2d_results/pdm_lite/52_HighwayCutIn
+scripts/run_pdm_lite_route.sh: line 75: 45213 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 3600 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+== bench2drive_52 HighwayCutIn, PDM-Lite, job 0 (attempt 2/2)  07:36:06  ->  /home/harsh/b2d_results/pdm_lite/52_HighwayCutIn
+== bench2drive_42 InvadingTurn, PDM-Lite, job 1 (attempt 2/2)  08:09:21  ->  /home/harsh/b2d_results/pdm_lite/42_InvadingTurn
+== bench2drive_50 MergerIntoSlowTraffic, PDM-Lite, job 2 (attempt 2/2)  08:30:17  ->  /home/harsh/b2d_results/pdm_lite/50_MergerIntoSlowTraffic
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/52_HighwayCutIn/leaderboard.log
+== bench2drive_53 HighwayCutIn, PDM-Lite, job 0 (attempt 1/2)  08:36:08  ->  /home/harsh/b2d_results/pdm_lite/53_HighwayCutIn
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/42_InvadingTurn/leaderboard.log
+== bench2drive_54 CrossingBicycleFlow, PDM-Lite, job 1 (attempt 1/2)  09:09:23  ->  /home/harsh/b2d_results/pdm_lite/54_CrossingBicycleFlow
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/50_MergerIntoSlowTraffic/leaderboard.log
+== bench2drive_55 CrossingBicycleFlow, PDM-Lite, job 2 (attempt 1/2)  09:30:19  ->  /home/harsh/b2d_results/pdm_lite/55_CrossingBicycleFlow
+== bench2drive_53 HighwayCutIn, PDM-Lite, job 0 (attempt 2/2)  09:36:10  ->  /home/harsh/b2d_results/pdm_lite/53_HighwayCutIn
+== bench2drive_54 CrossingBicycleFlow, PDM-Lite, job 1 (attempt 2/2)  10:09:25  ->  /home/harsh/b2d_results/pdm_lite/54_CrossingBicycleFlow
+== bench2drive_55 CrossingBicycleFlow, PDM-Lite, job 2 (attempt 2/2)  10:30:21  ->  /home/harsh/b2d_results/pdm_lite/55_CrossingBicycleFlow
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/53_HighwayCutIn/leaderboard.log
+== bench2drive_56 CrossingBicycleFlow, PDM-Lite, job 0 (attempt 1/2)  10:36:12  ->  /home/harsh/b2d_results/pdm_lite/56_CrossingBicycleFlow
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/54_CrossingBicycleFlow/leaderboard.log
+== bench2drive_57 CrossingBicycleFlow, PDM-Lite, job 1 (attempt 1/2)  11:09:27  ->  /home/harsh/b2d_results/pdm_lite/57_CrossingBicycleFlow
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/55_CrossingBicycleFlow/leaderboard.log
+== bench2drive_58 CrossingBicycleFlow, PDM-Lite, job 2 (attempt 1/2)  11:30:23  ->  /home/harsh/b2d_results/pdm_lite/58_CrossingBicycleFlow
+== bench2drive_56 CrossingBicycleFlow, PDM-Lite, job 0 (attempt 2/2)  11:36:14  ->  /home/harsh/b2d_results/pdm_lite/56_CrossingBicycleFlow
+== bench2drive_57 CrossingBicycleFlow, PDM-Lite, job 1 (attempt 2/2)  12:09:29  ->  /home/harsh/b2d_results/pdm_lite/57_CrossingBicycleFlow
+== bench2drive_58 CrossingBicycleFlow, PDM-Lite, job 2 (attempt 2/2)  12:30:25  ->  /home/harsh/b2d_results/pdm_lite/58_CrossingBicycleFlow
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/56_CrossingBicycleFlow/leaderboard.log
+== bench2drive_59 VanillaSignalizedTurnEncounterRedLight, PDM-Lite, job 0 (attempt 1/2)  12:36:16  ->  /home/harsh/b2d_results/pdm_lite/59_VanillaSignalizedTurnEncounterRedLight
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/57_CrossingBicycleFlow/leaderboard.log
+== bench2drive_60 VanillaNonSignalizedTurn, PDM-Lite, job 1 (attempt 1/2)  13:09:31  ->  /home/harsh/b2d_results/pdm_lite/60_VanillaNonSignalizedTurn
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/58_CrossingBicycleFlow/leaderboard.log
+== bench2drive_61 VanillaNonSignalizedTurnEncounterStopsign, PDM-Lite, job 2 (attempt 1/2)  13:30:28  ->  /home/harsh/b2d_results/pdm_lite/61_VanillaNonSignalizedTurnEncounterStopsign
+== bench2drive_59 VanillaSignalizedTurnEncounterRedLight, PDM-Lite, job 0 (attempt 2/2)  13:36:18  ->  /home/harsh/b2d_results/pdm_lite/59_VanillaSignalizedTurnEncounterRedLight
+== bench2drive_60 VanillaNonSignalizedTurn, PDM-Lite, job 1 (attempt 2/2)  14:09:33  ->  /home/harsh/b2d_results/pdm_lite/60_VanillaNonSignalizedTurn
+== bench2drive_61 VanillaNonSignalizedTurnEncounterStopsign, PDM-Lite, job 2 (attempt 2/2)  14:30:30  ->  /home/harsh/b2d_results/pdm_lite/61_VanillaNonSignalizedTurnEncounterStopsign
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/59_VanillaSignalizedTurnEncounterRedLight/leaderboard.log
+== bench2drive_62 VanillaNonSignalizedTurnEncounterStopsign, PDM-Lite, job 0 (attempt 1/2)  14:36:21  ->  /home/harsh/b2d_results/pdm_lite/62_VanillaNonSignalizedTurnEncounterStopsign
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/60_VanillaNonSignalizedTurn/leaderboard.log
+== bench2drive_63 ParkingCrossingPedestrian, PDM-Lite, job 1 (attempt 1/2)  15:09:36  ->  /home/harsh/b2d_results/pdm_lite/63_ParkingCrossingPedestrian
+--- restarted 2026-10-27 15:14:46 with the port fixes
+220 routes, 3 jobs, from 2026-10-27 15:14:46
+== bench2drive_00 ParkingCutIn: done already
+== bench2drive_01 ParkedObstacle: done already
+== bench2drive_02 HazardAtSideLane: done already
+== bench2drive_03 HazardAtSideLane, PDM-Lite, job 0 (attempt 1/2)  15:14:47  ->  /home/harsh/b2d_results/pdm_lite/03_HazardAtSideLane
+== bench2drive_04 ConstructionObstacleTwoWays: done already
+== bench2drive_05 ConstructionObstacleTwoWays: done already
+== bench2drive_06 AccidentTwoWays: done already
+== bench2drive_07 ParkingExit: done already
+== bench2drive_08 SignalizedJunctionRightTurn: done already
+== bench2drive_09 OppositeVehicleRunningRedLight: done already
+== bench2drive_10 NonSignalizedJunctionLeftTurn: done already
+== bench2drive_11 NonSignalizedJunctionLeftTurn: done already
+== bench2drive_12 NonSignalizedJunctionLeftTurn: done already
+== bench2drive_13 NonSignalizedJunctionRightTurn: done already
+== bench2drive_14 OppositeVehicleTakingPriority: done already
+== bench2drive_15 OppositeVehicleTakingPriority: done already
+== bench2drive_16 OppositeVehicleTakingPriority: done already
+== bench2drive_17 VehicleTurningRoute: done already
+== bench2drive_18 VehicleTurningRoutePedestrian: done already
+== bench2drive_19 EnterActorFlow, PDM-Lite, job 1 (attempt 1/2)  15:15:07  ->  /home/harsh/b2d_results/pdm_lite/19_EnterActorFlow
+== bench2drive_20 BlockedIntersection: done already
+== bench2drive_21 BlockedIntersection: done already
+== bench2drive_22 MergerIntoSlowTraffic: done already
+== bench2drive_23 MergerIntoSlowTraffic, PDM-Lite, job 2 (attempt 1/2)  15:15:27  ->  /home/harsh/b2d_results/pdm_lite/23_MergerIntoSlowTraffic
+scripts/run_pdm_lite_route.sh: line 80: 86176 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+== bench2drive_19 EnterActorFlow, PDM-Lite, job 1 (attempt 2/2)  15:18:01  ->  /home/harsh/b2d_results/pdm_lite/19_EnterActorFlow
+scripts/run_pdm_lite_route.sh: line 80: 86308 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+== bench2drive_23 MergerIntoSlowTraffic, PDM-Lite, job 2 (attempt 2/2)  15:18:07  ->  /home/harsh/b2d_results/pdm_lite/23_MergerIntoSlowTraffic
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.1 s in 41 s wall time, route length 133 m
+== bench2drive_24 HighwayCutIn: done already
+== bench2drive_25 VanillaSignalizedTurnEncounterRedLight: done already
+== bench2drive_26 VanillaNonSignalizedTurn: done already
+== bench2drive_27 VanillaNonSignalizedTurn: done already
+== bench2drive_28 VanillaNonSignalizedTurn: done already
+== bench2drive_29 VanillaNonSignalizedTurnEncounterStopsign: done already
+== bench2drive_30 ConstructionObstacle: done already
+== bench2drive_31 ConstructionObstacle: done already
+== bench2drive_32 Accident, PDM-Lite, job 0 (attempt 1/2)  15:18:22  ->  /home/harsh/b2d_results/pdm_lite/32_Accident
+scripts/run_pdm_lite_route.sh: line 80: 86738 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/23_MergerIntoSlowTraffic/leaderboard.log
+== bench2drive_33 Accident: done already
+== bench2drive_34 ParkedObstacle: done already
+== bench2drive_35 ConstructionObstacleTwoWays: done already
+== bench2drive_36 AccidentTwoWays: done already
+== bench2drive_37 ParkedObstacleTwoWays: done already
+== bench2drive_38 ParkedObstacleTwoWays: done already
+== bench2drive_39 StaticCutIn: done already
+== bench2drive_40 StaticCutIn: done already
+== bench2drive_41 InvadingTurn, PDM-Lite, job 2 (attempt 1/2)  15:20:50  ->  /home/harsh/b2d_results/pdm_lite/41_InvadingTurn
+scripts/run_pdm_lite_route.sh: line 80: 86662 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/19_EnterActorFlow/leaderboard.log
+== bench2drive_42 InvadingTurn, PDM-Lite, job 1 (attempt 1/2)  15:20:55  ->  /home/harsh/b2d_results/pdm_lite/42_InvadingTurn
+scripts/run_pdm_lite_route.sh: line 80: 86980 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+== bench2drive_32 Accident, PDM-Lite, job 0 (attempt 2/2)  15:21:02  ->  /home/harsh/b2d_results/pdm_lite/32_Accident
+scripts/run_pdm_lite_route.sh: line 80: 87358 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+scripts/run_pdm_lite_route.sh: line 80: 87552 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+== bench2drive_41 InvadingTurn, PDM-Lite, job 2 (attempt 2/2)  15:23:45  ->  /home/harsh/b2d_results/pdm_lite/41_InvadingTurn
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/32_Accident/leaderboard.log
+== bench2drive_43 OppositeVehicleRunningRedLight: done already
+== bench2drive_44 OppositeVehicleRunningRedLight: done already
+== bench2drive_45 NonSignalizedJunctionLeftTurn: done already
+== bench2drive_46 NonSignalizedJunctionRightTurn: done already
+== bench2drive_47 OppositeVehicleTakingPriority: done already
+== bench2drive_48 VehicleTurningRoute: done already
+== bench2drive_49 BlockedIntersection: done already
+== bench2drive_50 MergerIntoSlowTraffic, PDM-Lite, job 0 (attempt 1/2)  15:23:46  ->  /home/harsh/b2d_results/pdm_lite/50_MergerIntoSlowTraffic
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.4 s in 44 s wall time, route length 112 m
+== bench2drive_51 HighwayCutIn: done already
+== bench2drive_52 HighwayCutIn, PDM-Lite, job 1 (attempt 1/2)  15:24:40  ->  /home/harsh/b2d_results/pdm_lite/52_HighwayCutIn
+scripts/run_pdm_lite_route.sh: line 80: 88279 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/41_InvadingTurn/leaderboard.log
+== bench2drive_53 HighwayCutIn, PDM-Lite, job 2 (attempt 1/2)  15:26:40  ->  /home/harsh/b2d_results/pdm_lite/53_HighwayCutIn
+scripts/run_pdm_lite_route.sh: line 80: 88811 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 20.5 s in 52 s wall time, route length 164 m
+== bench2drive_54 CrossingBicycleFlow, PDM-Lite, job 0 (attempt 1/2)  15:27:32  ->  /home/harsh/b2d_results/pdm_lite/54_CrossingBicycleFlow
+== bench2drive_52 HighwayCutIn, PDM-Lite, job 1 (attempt 2/2)  15:27:34  ->  /home/harsh/b2d_results/pdm_lite/52_HighwayCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 11.9 s in 37 s wall time, route length 136 m
+== bench2drive_55 CrossingBicycleFlow, PDM-Lite, job 2 (attempt 1/2)  15:30:10  ->  /home/harsh/b2d_results/pdm_lite/55_CrossingBicycleFlow
+scripts/run_pdm_lite_route.sh: line 80: 89511 Segmentation fault      SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+   no result after 2 attempts: see /home/harsh/b2d_results/pdm_lite/52_HighwayCutIn/leaderboard.log
+== bench2drive_56 CrossingBicycleFlow, PDM-Lite, job 1 (attempt 1/2)  15:30:18  ->  /home/harsh/b2d_results/pdm_lite/56_CrossingBicycleFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.0 s in 50 s wall time, route length 83 m
+== bench2drive_57 CrossingBicycleFlow, PDM-Lite, job 0 (attempt 1/2)  15:31:13  ->  /home/harsh/b2d_results/pdm_lite/57_CrossingBicycleFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.4 s in 56 s wall time, route length 83 m
+== bench2drive_58 CrossingBicycleFlow, PDM-Lite, job 2 (attempt 1/2)  15:34:08  ->  /home/harsh/b2d_results/pdm_lite/58_CrossingBicycleFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.9 s in 74 s wall time, route length 86 m
+== bench2drive_59 VanillaSignalizedTurnEncounterRedLight, PDM-Lite, job 1 (attempt 1/2)  15:34:32  ->  /home/harsh/b2d_results/pdm_lite/59_VanillaSignalizedTurnEncounterRedLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 31.3 s in 129 s wall time, route length 86 m
+== bench2drive_60 VanillaNonSignalizedTurn, PDM-Lite, job 0 (attempt 1/2)  15:36:41  ->  /home/harsh/b2d_results/pdm_lite/60_VanillaNonSignalizedTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.2 s in 53 s wall time, route length 80 m
+== bench2drive_61 VanillaNonSignalizedTurnEncounterStopsign, PDM-Lite, job 2 (attempt 1/2)  15:38:20  ->  /home/harsh/b2d_results/pdm_lite/61_VanillaNonSignalizedTurnEncounterStopsign
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 5.7 s in 16 s wall time, route length 63 m
+== bench2drive_62 VanillaNonSignalizedTurnEncounterStopsign, PDM-Lite, job 0 (attempt 1/2)  15:40:13  ->  /home/harsh/b2d_results/pdm_lite/62_VanillaNonSignalizedTurnEncounterStopsign
+- status: Completed
+- driving score 70.00, route completion 100.0 %, infraction penalty 0.70
+- simulated 51.0 s in 177 s wall time, route length 55 m
+== bench2drive_63 ParkingCrossingPedestrian, PDM-Lite, job 1 (attempt 1/2)  15:40:30  ->  /home/harsh/b2d_results/pdm_lite/63_ParkingCrossingPedestrian
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.0 s in 28 s wall time, route length 62 m
+== bench2drive_64 ParkingCrossingPedestrian, PDM-Lite, job 2 (attempt 1/2)  15:41:57  ->  /home/harsh/b2d_results/pdm_lite/64_ParkingCrossingPedestrian
+--- 2026-10-27 15:43:31 one attempt per route from here, no rerun pass
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 9.8 s in 28 s wall time, route length 61 m
+== bench2drive_65 Accident, PDM-Lite, job 0 (attempt 1/1)  15:43:42  ->  /home/harsh/b2d_results/pdm_lite/65_Accident
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.2 s in 55 s wall time, route length 133 m
+== bench2drive_66 YieldToEmergencyVehicle, PDM-Lite, job 1 (attempt 1/1)  15:45:26  ->  /home/harsh/b2d_results/pdm_lite/66_YieldToEmergencyVehicle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 33.8 s in 91 s wall time, route length 117 m
+== bench2drive_67 YieldToEmergencyVehicle, PDM-Lite, job 2 (attempt 1/1)  15:47:18  ->  /home/harsh/b2d_results/pdm_lite/67_YieldToEmergencyVehicle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 18.6 s in 51 s wall time, route length 133 m
+== bench2drive_68 YieldToEmergencyVehicle, PDM-Lite, job 0 (attempt 1/1)  15:48:23  ->  /home/harsh/b2d_results/pdm_lite/68_YieldToEmergencyVehicle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 9.9 s in 29 s wall time, route length 103 m
+== bench2drive_69 YieldToEmergencyVehicle, PDM-Lite, job 1 (attempt 1/1)  15:49:37  ->  /home/harsh/b2d_results/pdm_lite/69_YieldToEmergencyVehicle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.4 s in 57 s wall time, route length 103 m
+== bench2drive_70 AccidentTwoWays, PDM-Lite, job 2 (attempt 1/1)  15:52:00  ->  /home/harsh/b2d_results/pdm_lite/70_AccidentTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.2 s in 32 s wall time, route length 102 m
+== bench2drive_71 HazardAtSideLaneTwoWays, PDM-Lite, job 0 (attempt 1/1)  15:52:40  ->  /home/harsh/b2d_results/pdm_lite/71_HazardAtSideLaneTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 14.3 s in 44 s wall time, route length 103 m
+== bench2drive_72 ParkedObstacleTwoWays, PDM-Lite, job 1 (attempt 1/1)  15:54:02  ->  /home/harsh/b2d_results/pdm_lite/72_ParkedObstacleTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 23.4 s in 79 s wall time, route length 133 m
+== bench2drive_73 VehicleOpensDoorTwoWays, PDM-Lite, job 2 (attempt 1/1)  15:57:11  ->  /home/harsh/b2d_results/pdm_lite/73_VehicleOpensDoorTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.6 s in 57 s wall time, route length 132 m
+== bench2drive_74 VehicleOpensDoorTwoWays, PDM-Lite, job 0 (attempt 1/1)  15:57:31  ->  /home/harsh/b2d_results/pdm_lite/74_VehicleOpensDoorTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 20.1 s in 65 s wall time, route length 133 m
+== bench2drive_75 VehicleOpensDoorTwoWays, PDM-Lite, job 0 (attempt 1/1)  16:02:27  ->  /home/harsh/b2d_results/pdm_lite/75_VehicleOpensDoorTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 26.6 s in 82 s wall time, route length 133 m
+== bench2drive_76 VehicleOpensDoorTwoWays, PDM-Lite, job 2 (attempt 1/1)  16:02:28  ->  /home/harsh/b2d_results/pdm_lite/76_VehicleOpensDoorTwoWays
+- status: Completed
+- driving score 66.56, route completion 100.0 %, infraction penalty 0.67
+- simulated 251.9 s in 893 s wall time, route length 132 m
+== bench2drive_77 ParkingExit, PDM-Lite, job 1 (attempt 1/1)  16:13:25  ->  /home/harsh/b2d_results/pdm_lite/77_ParkingExit
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 20.7 s in 76 s wall time, route length 133 m
+== bench2drive_78 ParkingExit, PDM-Lite, job 1 (attempt 1/1)  16:18:48  ->  /home/harsh/b2d_results/pdm_lite/78_ParkingExit
+- status: Completed
+- driving score 70.00, route completion 100.0 %, infraction penalty 0.70
+- simulated 248.1 s in 872 s wall time, route length 133 m
+== bench2drive_79 HardBreakRoute, PDM-Lite, job 0 (attempt 1/1)  16:21:04  ->  /home/harsh/b2d_results/pdm_lite/79_HardBreakRoute
+- status: Completed
+- driving score 70.00, route completion 100.0 %, infraction penalty 0.70
+- simulated 249.2 s in 869 s wall time, route length 130 m
+== bench2drive_80 ControlLoss, PDM-Lite, job 2 (attempt 1/1)  16:21:13  ->  /home/harsh/b2d_results/pdm_lite/80_ControlLoss
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 23.3 s in 59 s wall time, route length 133 m
+== bench2drive_81 InvadingTurn, PDM-Lite, job 1 (attempt 1/1)  16:23:55  ->  /home/harsh/b2d_results/pdm_lite/81_InvadingTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.6 s in 47 s wall time, route length 132 m
+== bench2drive_82 InvadingTurn, PDM-Lite, job 2 (attempt 1/1)  16:25:37  ->  /home/harsh/b2d_results/pdm_lite/82_InvadingTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 27.7 s in 76 s wall time, route length 135 m
+== bench2drive_83 InvadingTurn, PDM-Lite, job 0 (attempt 1/1)  16:26:09  ->  /home/harsh/b2d_results/pdm_lite/83_InvadingTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 7.3 s in 24 s wall time, route length 101 m
+== bench2drive_84 NonSignalizedJunctionRightTurn, PDM-Lite, job 2 (attempt 1/1)  16:29:52  ->  /home/harsh/b2d_results/pdm_lite/84_NonSignalizedJunctionRightTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 7.7 s in 21 s wall time, route length 103 m
+== bench2drive_85 NonSignalizedJunctionRightTurn, PDM-Lite, job 0 (attempt 1/1)  16:30:12  ->  /home/harsh/b2d_results/pdm_lite/85_NonSignalizedJunctionRightTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.7 s in 44 s wall time, route length 74 m
+== bench2drive_86 NonSignalizedJunctionRightTurn, PDM-Lite, job 2 (attempt 1/1)  16:34:37  ->  /home/harsh/b2d_results/pdm_lite/86_NonSignalizedJunctionRightTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 11.5 s in 38 s wall time, route length 73 m
+== bench2drive_87 OppositeVehicleTakingPriority, PDM-Lite, job 0 (attempt 1/1)  16:34:50  ->  /home/harsh/b2d_results/pdm_lite/87_OppositeVehicleTakingPriority
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.1 s in 40 s wall time, route length 72 m
+== bench2drive_88 VehicleTurningRoute, PDM-Lite, job 2 (attempt 1/1)  16:39:13  ->  /home/harsh/b2d_results/pdm_lite/88_VehicleTurningRoute
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.7 s in 41 s wall time, route length 76 m
+== bench2drive_89 VehicleTurningRoute, PDM-Lite, job 0 (attempt 1/1)  16:39:27  ->  /home/harsh/b2d_results/pdm_lite/89_VehicleTurningRoute
+   no result after 1 attempts: see /home/harsh/b2d_results/pdm_lite/81_InvadingTurn/leaderboard.log
+== bench2drive_90 VehicleTurningRoute, PDM-Lite, job 1 (attempt 1/1)  16:40:55  ->  /home/harsh/b2d_results/pdm_lite/90_VehicleTurningRoute
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 18.4 s in 97 s wall time, route length 66 m
+== bench2drive_91 VehicleTurningRoutePedestrian, PDM-Lite, job 2 (attempt 1/1)  16:44:53  ->  /home/harsh/b2d_results/pdm_lite/91_VehicleTurningRoutePedestrian
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 19.4 s in 115 s wall time, route length 79 m
+== bench2drive_92 VehicleTurningRoutePedestrian, PDM-Lite, job 0 (attempt 1/1)  16:45:14  ->  /home/harsh/b2d_results/pdm_lite/92_VehicleTurningRoutePedestrian
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 18.2 s in 80 s wall time, route length 74 m
+== bench2drive_93 EnterActorFlow, PDM-Lite, job 1 (attempt 1/1)  16:46:33  ->  /home/harsh/b2d_results/pdm_lite/93_EnterActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 55.6 s in 210 s wall time, route length 74 m
+== bench2drive_94 MergerIntoSlowTraffic, PDM-Lite, job 0 (attempt 1/1)  16:52:41  ->  /home/harsh/b2d_results/pdm_lite/94_MergerIntoSlowTraffic
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 106.0 s in 240 s wall time, route length 81 m
+== bench2drive_95 MergerIntoSlowTraffic, PDM-Lite, job 1 (attempt 1/1)  16:54:03  ->  /home/harsh/b2d_results/pdm_lite/95_MergerIntoSlowTraffic
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 25.2 s in 74 s wall time, route length 223 m
+== bench2drive_96 HighwayCutIn, PDM-Lite, job 0 (attempt 1/1)  16:57:21  ->  /home/harsh/b2d_results/pdm_lite/96_HighwayCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.0 s in 39 s wall time, route length 182 m
+== bench2drive_97 VanillaSignalizedTurnEncounterRedLight, PDM-Lite, job 1 (attempt 1/1)  16:58:03  ->  /home/harsh/b2d_results/pdm_lite/97_VanillaSignalizedTurnEncounterRedLight
+scripts/run_pdm_lite_route.sh: line 82: 108569 Aborted                 SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+   no result after 1 attempts: see /home/harsh/b2d_results/pdm_lite/91_VehicleTurningRoutePedestrian/leaderboard.log
+== bench2drive_98 VanillaSignalizedTurnEncounterRedLight, PDM-Lite, job 2 (attempt 1/1)  16:58:54  ->  /home/harsh/b2d_results/pdm_lite/98_VanillaSignalizedTurnEncounterRedLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 14.3 s in 46 s wall time, route length 141 m
+== bench2drive_99 VanillaSignalizedTurnEncounterRedLight, PDM-Lite, job 0 (attempt 1/1)  17:01:40  ->  /home/harsh/b2d_results/pdm_lite/99_VanillaSignalizedTurnEncounterRedLight
+- status: Completed
+- driving score 70.00, route completion 100.0 %, infraction penalty 0.70
+- simulated 35.5 s in 108 s wall time, route length 65 m
+== bench2drive_100 VanillaNonSignalizedTurn, PDM-Lite, job 1 (attempt 1/1)  17:03:28  ->  /home/harsh/b2d_results/pdm_lite/100_VanillaNonSignalizedTurn
+- status: Completed
+- driving score 70.00, route completion 100.0 %, infraction penalty 0.70
+- simulated 36.5 s in 140 s wall time, route length 61 m
+== bench2drive_101 VanillaNonSignalizedTurnEncounterStopsign, PDM-Lite, job 2 (attempt 1/1)  17:05:07  ->  /home/harsh/b2d_results/pdm_lite/101_VanillaNonSignalizedTurnEncounterStopsign
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 26.4 s in 108 s wall time, route length 55 m
+== bench2drive_102 VanillaNonSignalizedTurnEncounterStopsign, PDM-Lite, job 0 (attempt 1/1)  17:07:36  ->  /home/harsh/b2d_results/pdm_lite/102_VanillaNonSignalizedTurnEncounterStopsign
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 6.0 s in 18 s wall time, route length 64 m
+== bench2drive_103 SignalizedJunctionLeftTurn, PDM-Lite, job 1 (attempt 1/1)  17:07:39  ->  /home/harsh/b2d_results/pdm_lite/103_SignalizedJunctionLeftTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 9.7 s in 31 s wall time, route length 59 m
+== bench2drive_104 SignalizedJunctionLeftTurn, PDM-Lite, job 2 (attempt 1/1)  17:09:31  ->  /home/harsh/b2d_results/pdm_lite/104_SignalizedJunctionLeftTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.1 s in 30 s wall time, route length 65 m
+== bench2drive_105 SignalizedJunctionLeftTurn, PDM-Lite, job 0 (attempt 1/1)  17:12:04  ->  /home/harsh/b2d_results/pdm_lite/105_SignalizedJunctionLeftTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.3 s in 51 s wall time, route length 71 m
+== bench2drive_106 SignalizedJunctionLeftTurn, PDM-Lite, job 2 (attempt 1/1)  17:13:31  ->  /home/harsh/b2d_results/pdm_lite/106_SignalizedJunctionLeftTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 14.2 s in 46 s wall time, route length 78 m
+== bench2drive_107 SignalizedJunctionLeftTurn, PDM-Lite, job 0 (attempt 1/1)  17:15:56  ->  /home/harsh/b2d_results/pdm_lite/107_SignalizedJunctionLeftTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.9 s in 45 s wall time, route length 78 m
+== bench2drive_108 SignalizedJunctionRightTurn, PDM-Lite, job 2 (attempt 1/1)  17:17:17  ->  /home/harsh/b2d_results/pdm_lite/108_SignalizedJunctionRightTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 14.8 s in 47 s wall time, route length 77 m
+== bench2drive_109 VehicleTurningRoutePedestrian, PDM-Lite, job 0 (attempt 1/1)  17:19:52  ->  /home/harsh/b2d_results/pdm_lite/109_VehicleTurningRoutePedestrian
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.8 s in 34 s wall time, route length 65 m
+== bench2drive_110 VehicleTurningRoutePedestrian, PDM-Lite, job 2 (attempt 1/1)  17:20:59  ->  /home/harsh/b2d_results/pdm_lite/110_VehicleTurningRoutePedestrian
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 14.9 s in 59 s wall time, route length 76 m
+== bench2drive_111 EnterActorFlow, PDM-Lite, job 0 (attempt 1/1)  17:24:06  ->  /home/harsh/b2d_results/pdm_lite/111_EnterActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 56.6 s in 214 s wall time, route length 76 m
+== bench2drive_112 EnterActorFlow, PDM-Lite, job 2 (attempt 1/1)  17:27:42  ->  /home/harsh/b2d_results/pdm_lite/112_EnterActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 35.5 s in 113 s wall time, route length 86 m
+== bench2drive_113 PedestrianCrossing, PDM-Lite, job 0 (attempt 1/1)  17:29:04  ->  /home/harsh/b2d_results/pdm_lite/113_PedestrianCrossing
+- status: Completed
+- driving score 70.00, route completion 100.0 %, infraction penalty 0.70
+- simulated 247.3 s in 1229 s wall time, route length 82 m
+== bench2drive_114 VanillaSignalizedTurnEncounterGreenLight, PDM-Lite, job 1 (attempt 1/1)  17:31:22  ->  /home/harsh/b2d_results/pdm_lite/114_VanillaSignalizedTurnEncounterGreenLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 14.5 s in 54 s wall time, route length 75 m
+== bench2drive_115 VanillaSignalizedTurnEncounterGreenLight, PDM-Lite, job 0 (attempt 1/1)  17:33:05  ->  /home/harsh/b2d_results/pdm_lite/115_VanillaSignalizedTurnEncounterGreenLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 21.1 s in 90 s wall time, route length 58 m
+== bench2drive_116 VanillaSignalizedTurnEncounterGreenLight, PDM-Lite, job 1 (attempt 1/1)  17:36:09  ->  /home/harsh/b2d_results/pdm_lite/116_VanillaSignalizedTurnEncounterGreenLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 21.2 s in 75 s wall time, route length 62 m
+== bench2drive_117 SequentialLaneChange, PDM-Lite, job 0 (attempt 1/1)  17:37:23  ->  /home/harsh/b2d_results/pdm_lite/117_SequentialLaneChange
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.0 s in 51 s wall time, route length 115 m
+== bench2drive_118 SequentialLaneChange, PDM-Lite, job 0 (attempt 1/1)  17:40:59  ->  /home/harsh/b2d_results/pdm_lite/118_SequentialLaneChange
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 36.2 s in 132 s wall time, route length 59 m
+== bench2drive_119 SequentialLaneChange, PDM-Lite, job 1 (attempt 1/1)  17:41:08  ->  /home/harsh/b2d_results/pdm_lite/119_SequentialLaneChange
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 21.1 s in 53 s wall time, route length 115 m
+== bench2drive_120 SequentialLaneChange, PDM-Lite, job 0 (attempt 1/1)  17:44:32  ->  /home/harsh/b2d_results/pdm_lite/120_SequentialLaneChange
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 21.9 s in 80 s wall time, route length 120 m
+== bench2drive_121 SequentialLaneChange, PDM-Lite, job 1 (attempt 1/1)  17:45:11  ->  /home/harsh/b2d_results/pdm_lite/121_SequentialLaneChange
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.6 s in 41 s wall time, route length 116 m
+== bench2drive_122 DynamicObjectCrossing, PDM-Lite, job 0 (attempt 1/1)  17:47:57  ->  /home/harsh/b2d_results/pdm_lite/122_DynamicObjectCrossing
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.4 s in 37 s wall time, route length 121 m
+== bench2drive_123 ParkingCrossingPedestrian, PDM-Lite, job 1 (attempt 1/1)  17:48:30  ->  /home/harsh/b2d_results/pdm_lite/123_ParkingCrossingPedestrian
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.3 s in 56 s wall time, route length 133 m
+== bench2drive_124 ParkingCutIn, PDM-Lite, job 0 (attempt 1/1)  17:51:41  ->  /home/harsh/b2d_results/pdm_lite/124_ParkingCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.9 s in 69 s wall time, route length 133 m
+== bench2drive_125 ParkingCutIn, PDM-Lite, job 1 (attempt 1/1)  17:52:27  ->  /home/harsh/b2d_results/pdm_lite/125_ParkingCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.8 s in 46 s wall time, route length 133 m
+== bench2drive_126 ParkingCutIn, PDM-Lite, job 0 (attempt 1/1)  17:55:13  ->  /home/harsh/b2d_results/pdm_lite/126_ParkingCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.6 s in 45 s wall time, route length 132 m
+== bench2drive_127 ConstructionObstacleTwoWays, PDM-Lite, job 1 (attempt 1/1)  17:55:57  ->  /home/harsh/b2d_results/pdm_lite/127_ConstructionObstacleTwoWays
+   no result after 1 attempts: see /home/harsh/b2d_results/pdm_lite/112_EnterActorFlow/leaderboard.log
+== bench2drive_128 HighwayExit, PDM-Lite, job 2 (attempt 1/1)  17:57:47  ->  /home/harsh/b2d_results/pdm_lite/128_HighwayExit
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.6 s in 63 s wall time, route length 132 m
+== bench2drive_129 HighwayExit, PDM-Lite, job 0 (attempt 1/1)  17:59:06  ->  /home/harsh/b2d_results/pdm_lite/129_HighwayExit
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 30.8 s in 87 s wall time, route length 132 m
+== bench2drive_130 HighwayExit, PDM-Lite, job 1 (attempt 1/1)  18:00:19  ->  /home/harsh/b2d_results/pdm_lite/130_HighwayExit
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 23.6 s in 62 s wall time, route length 107 m
+== bench2drive_131 HighwayExit, PDM-Lite, job 2 (attempt 1/1)  18:01:50  ->  /home/harsh/b2d_results/pdm_lite/131_HighwayExit
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.6 s in 29 s wall time, route length 99 m
+== bench2drive_132 InterurbanAdvancedActorFlow, PDM-Lite, job 0 (attempt 1/1)  18:02:34  ->  /home/harsh/b2d_results/pdm_lite/132_InterurbanAdvancedActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 29.1 s in 90 s wall time, route length 166 m
+== bench2drive_133 InterurbanAdvancedActorFlow, PDM-Lite, job 1 (attempt 1/1)  18:05:40  ->  /home/harsh/b2d_results/pdm_lite/133_InterurbanAdvancedActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 27.9 s in 114 s wall time, route length 154 m
+== bench2drive_134 InterurbanAdvancedActorFlow, PDM-Lite, job 2 (attempt 1/1)  18:06:41  ->  /home/harsh/b2d_results/pdm_lite/134_InterurbanAdvancedActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.1 s in 30 s wall time, route length 155 m
+== bench2drive_135 MergerIntoSlowTrafficV2, PDM-Lite, job 0 (attempt 1/1)  18:06:49  ->  /home/harsh/b2d_results/pdm_lite/135_MergerIntoSlowTrafficV2
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.2 s in 49 s wall time, route length 115 m
+== bench2drive_136 InterurbanActorFlow, PDM-Lite, job 1 (attempt 1/1)  18:09:29  ->  /home/harsh/b2d_results/pdm_lite/136_InterurbanActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 9.9 s in 29 s wall time, route length 149 m
+== bench2drive_137 InterurbanActorFlow, PDM-Lite, job 2 (attempt 1/1)  18:10:03  ->  /home/harsh/b2d_results/pdm_lite/137_InterurbanActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.0 s in 30 s wall time, route length 147 m
+== bench2drive_138 InterurbanActorFlow, PDM-Lite, job 0 (attempt 1/1)  18:10:05  ->  /home/harsh/b2d_results/pdm_lite/138_InterurbanActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 19.4 s in 56 s wall time, route length 159 m
+== bench2drive_139 InterurbanActorFlow, PDM-Lite, job 1 (attempt 1/1)  18:14:12  ->  /home/harsh/b2d_results/pdm_lite/139_InterurbanActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.2 s in 53 s wall time, route length 134 m
+== bench2drive_140 HighwayExit, PDM-Lite, job 0 (attempt 1/1)  18:14:25  ->  /home/harsh/b2d_results/pdm_lite/140_HighwayExit
+- status: Failed - Agent got blocked
+- driving score 17.68, route completion 27.2 %, infraction penalty 0.65
+- simulated 64.7 s in 171 s wall time, route length 107 m
+== bench2drive_141 InterurbanAdvancedActorFlow, PDM-Lite, job 2 (attempt 1/1)  18:15:44  ->  /home/harsh/b2d_results/pdm_lite/141_InterurbanAdvancedActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.7 s in 38 s wall time, route length 113 m
+== bench2drive_142 InterurbanAdvancedActorFlow, PDM-Lite, job 1 (attempt 1/1)  18:17:46  ->  /home/harsh/b2d_results/pdm_lite/142_InterurbanAdvancedActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 19.6 s in 55 s wall time, route length 161 m
+== bench2drive_143 MergerIntoSlowTrafficV2, PDM-Lite, job 0 (attempt 1/1)  18:18:59  ->  /home/harsh/b2d_results/pdm_lite/143_MergerIntoSlowTrafficV2
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.1 s in 26 s wall time, route length 155 m
+== bench2drive_144 InterurbanActorFlow, PDM-Lite, job 2 (attempt 1/1)  18:19:49  ->  /home/harsh/b2d_results/pdm_lite/144_InterurbanActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.2 s in 44 s wall time, route length 115 m
+== bench2drive_145 ParkingCrossingPedestrian, PDM-Lite, job 1 (attempt 1/1)  18:21:28  ->  /home/harsh/b2d_results/pdm_lite/145_ParkingCrossingPedestrian
+- status: Completed
+- driving score 65.00, route completion 100.0 %, infraction penalty 0.65
+- simulated 10.6 s in 33 s wall time, route length 107 m
+== bench2drive_146 DynamicObjectCrossing, PDM-Lite, job 2 (attempt 1/1)  18:23:15  ->  /home/harsh/b2d_results/pdm_lite/146_DynamicObjectCrossing
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 34.4 s in 77 s wall time, route length 133 m
+== bench2drive_147 DynamicObjectCrossing, PDM-Lite, job 1 (attempt 1/1)  18:24:20  ->  /home/harsh/b2d_results/pdm_lite/147_DynamicObjectCrossing
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.2 s in 28 s wall time, route length 132 m
+== bench2drive_148 Accident, PDM-Lite, job 2 (attempt 1/1)  18:25:09  ->  /home/harsh/b2d_results/pdm_lite/148_Accident
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.3 s in 21 s wall time, route length 132 m
+== bench2drive_149 DynamicObjectCrossing, PDM-Lite, job 1 (attempt 1/1)  18:26:03  ->  /home/harsh/b2d_results/pdm_lite/149_DynamicObjectCrossing
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.1 s in 40 s wall time, route length 100 m
+== bench2drive_150 HazardAtSideLaneTwoWays, PDM-Lite, job 2 (attempt 1/1)  18:27:16  ->  /home/harsh/b2d_results/pdm_lite/150_HazardAtSideLaneTwoWays
+- status: Completed
+- driving score 60.00, route completion 100.0 %, infraction penalty 0.60
+- simulated 102.9 s in 284 s wall time, route length 151 m
+== bench2drive_151 ParkingCrossingPedestrian, PDM-Lite, job 0 (attempt 1/1)  18:27:29  ->  /home/harsh/b2d_results/pdm_lite/151_ParkingCrossingPedestrian
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.9 s in 39 s wall time, route length 134 m
+== bench2drive_152 HardBreakRoute, PDM-Lite, job 1 (attempt 1/1)  18:28:39  ->  /home/harsh/b2d_results/pdm_lite/152_HardBreakRoute
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 19.1 s in 31 s wall time, route length 131 m
+== bench2drive_153 DynamicObjectCrossing, PDM-Lite, job 2 (attempt 1/1)  18:29:12  ->  /home/harsh/b2d_results/pdm_lite/153_DynamicObjectCrossing
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.4 s in 20 s wall time, route length 103 m
+== bench2drive_154 ControlLoss, PDM-Lite, job 0 (attempt 1/1)  18:29:13  ->  /home/harsh/b2d_results/pdm_lite/154_ControlLoss
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.4 s in 43 s wall time, route length 100 m
+== bench2drive_155 ConstructionObstacle, PDM-Lite, job 0 (attempt 1/1)  18:31:27  ->  /home/harsh/b2d_results/pdm_lite/155_ConstructionObstacle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 24.4 s in 82 s wall time, route length 100 m
+== bench2drive_156 ParkedObstacle, PDM-Lite, job 1 (attempt 1/1)  18:31:31  ->  /home/harsh/b2d_results/pdm_lite/156_ParkedObstacle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.4 s in 53 s wall time, route length 132 m
+== bench2drive_157 ParkingCutIn, PDM-Lite, job 2 (attempt 1/1)  18:31:40  ->  /home/harsh/b2d_results/pdm_lite/157_ParkingCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.1 s in 32 s wall time, route length 136 m
+== bench2drive_158 HardBreakRoute, PDM-Lite, job 2 (attempt 1/1)  18:33:37  ->  /home/harsh/b2d_results/pdm_lite/158_HardBreakRoute
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 19.8 s in 52 s wall time, route length 132 m
+== bench2drive_159 ControlLoss, PDM-Lite, job 0 (attempt 1/1)  18:33:46  ->  /home/harsh/b2d_results/pdm_lite/159_ControlLoss
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.8 s in 17 s wall time, route length 103 m
+== bench2drive_160 ConstructionObstacle, PDM-Lite, job 0 (attempt 1/1)  18:35:25  ->  /home/harsh/b2d_results/pdm_lite/160_ConstructionObstacle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 50.5 s in 108 s wall time, route length 128 m
+== bench2drive_161 ConstructionObstacle, PDM-Lite, job 2 (attempt 1/1)  18:36:53  ->  /home/harsh/b2d_results/pdm_lite/161_ConstructionObstacle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 18.2 s in 46 s wall time, route length 145 m
+== bench2drive_162 Accident, PDM-Lite, job 0 (attempt 1/1)  18:37:36  ->  /home/harsh/b2d_results/pdm_lite/162_Accident
+- status: Completed
+- driving score 60.00, route completion 100.0 %, infraction penalty 0.60
+- simulated 115.8 s in 329 s wall time, route length 133 m
+== bench2drive_163 ControlLoss, PDM-Lite, job 1 (attempt 1/1)  18:38:30  ->  /home/harsh/b2d_results/pdm_lite/163_ControlLoss
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 11.2 s in 25 s wall time, route length 142 m
+== bench2drive_164 HazardAtSideLane, PDM-Lite, job 2 (attempt 1/1)  18:38:41  ->  /home/harsh/b2d_results/pdm_lite/164_HazardAtSideLane
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 19.6 s in 47 s wall time, route length 125 m
+== bench2drive_165 ParkedObstacle, PDM-Lite, job 0 (attempt 1/1)  18:39:51  ->  /home/harsh/b2d_results/pdm_lite/165_ParkedObstacle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 20.9 s in 34 s wall time, route length 131 m
+== bench2drive_166 StaticCutIn, PDM-Lite, job 1 (attempt 1/1)  18:40:28  ->  /home/harsh/b2d_results/pdm_lite/166_StaticCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.9 s in 38 s wall time, route length 155 m
+== bench2drive_167 YieldToEmergencyVehicle, PDM-Lite, job 2 (attempt 1/1)  18:40:42  ->  /home/harsh/b2d_results/pdm_lite/167_YieldToEmergencyVehicle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 20.4 s in 50 s wall time, route length 142 m
+== bench2drive_168 HazardAtSideLane, PDM-Lite, job 0 (attempt 1/1)  18:42:05  ->  /home/harsh/b2d_results/pdm_lite/168_HazardAtSideLane
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 10.4 s in 22 s wall time, route length 95 m
+== bench2drive_169 ParkedObstacle, PDM-Lite, job 2 (attempt 1/1)  18:42:29  ->  /home/harsh/b2d_results/pdm_lite/169_ParkedObstacle
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.9 s in 42 s wall time, route length 138 m
+== bench2drive_170 ConstructionObstacleTwoWays, PDM-Lite, job 1 (attempt 1/1)  18:42:34  ->  /home/harsh/b2d_results/pdm_lite/170_ConstructionObstacleTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.3 s in 47 s wall time, route length 134 m
+== bench2drive_171 HazardAtSideLane, PDM-Lite, job 0 (attempt 1/1)  18:44:17  ->  /home/harsh/b2d_results/pdm_lite/171_HazardAtSideLane
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.6 s in 39 s wall time, route length 138 m
+== bench2drive_172 AccidentTwoWays, PDM-Lite, job 2 (attempt 1/1)  18:44:41  ->  /home/harsh/b2d_results/pdm_lite/172_AccidentTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.2 s in 26 s wall time, route length 106 m
+== bench2drive_173 HazardAtSideLaneTwoWays, PDM-Lite, job 1 (attempt 1/1)  18:45:01  ->  /home/harsh/b2d_results/pdm_lite/173_HazardAtSideLaneTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 18.6 s in 40 s wall time, route length 128 m
+== bench2drive_174 AccidentTwoWays, PDM-Lite, job 0 (attempt 1/1)  18:46:28  ->  /home/harsh/b2d_results/pdm_lite/174_AccidentTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 16.8 s in 33 s wall time, route length 131 m
+== bench2drive_175 PedestrianCrossing, PDM-Lite, job 1 (attempt 1/1)  18:46:59  ->  /home/harsh/b2d_results/pdm_lite/175_PedestrianCrossing
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 30.9 s in 53 s wall time, route length 105 m
+== bench2drive_176 ParkedObstacleTwoWays, PDM-Lite, job 2 (attempt 1/1)  18:47:06  ->  /home/harsh/b2d_results/pdm_lite/176_ParkedObstacleTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 31.2 s in 54 s wall time, route length 129 m
+== bench2drive_177 ParkedObstacleTwoWays, PDM-Lite, job 0 (attempt 1/1)  18:48:49  ->  /home/harsh/b2d_results/pdm_lite/177_ParkedObstacleTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 20.2 s in 38 s wall time, route length 101 m
+== bench2drive_178 VehicleOpensDoorTwoWays, PDM-Lite, job 2 (attempt 1/1)  18:49:44  ->  /home/harsh/b2d_results/pdm_lite/178_VehicleOpensDoorTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 35.6 s in 90 s wall time, route length 84 m
+== bench2drive_179 HazardAtSideLaneTwoWays, PDM-Lite, job 1 (attempt 1/1)  18:49:54  ->  /home/harsh/b2d_results/pdm_lite/179_HazardAtSideLaneTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 19.0 s in 42 s wall time, route length 131 m
+== bench2drive_180 HazardAtSideLaneTwoWays, PDM-Lite, job 0 (attempt 1/1)  18:50:58  ->  /home/harsh/b2d_results/pdm_lite/180_HazardAtSideLaneTwoWays
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 18.4 s in 31 s wall time, route length 135 m
+== bench2drive_181 VanillaSignalizedTurnEncounterGreenLight, PDM-Lite, job 1 (attempt 1/1)  18:51:49  ->  /home/harsh/b2d_results/pdm_lite/181_VanillaSignalizedTurnEncounterGreenLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 31.9 s in 55 s wall time, route length 100 m
+== bench2drive_182 VanillaSignalizedTurnEncounterGreenLight, PDM-Lite, job 2 (attempt 1/1)  18:52:39  ->  /home/harsh/b2d_results/pdm_lite/182_VanillaSignalizedTurnEncounterGreenLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.6 s in 32 s wall time, route length 136 m
+== bench2drive_183 ParkingExit, PDM-Lite, job 0 (attempt 1/1)  18:52:53  ->  /home/harsh/b2d_results/pdm_lite/183_ParkingExit
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 7.2 s in 12 s wall time, route length 56 m
+== bench2drive_184 MergerIntoSlowTrafficV2, PDM-Lite, job 1 (attempt 1/1)  18:53:22  ->  /home/harsh/b2d_results/pdm_lite/184_MergerIntoSlowTrafficV2
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 22.4 s in 32 s wall time, route length 135 m
+== bench2drive_185 StaticCutIn, PDM-Lite, job 0 (attempt 1/1)  18:54:48  ->  /home/harsh/b2d_results/pdm_lite/185_StaticCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 50.5 s in 111 s wall time, route length 52 m
+== bench2drive_186 MergerIntoSlowTrafficV2, PDM-Lite, job 2 (attempt 1/1)  18:55:53  ->  /home/harsh/b2d_results/pdm_lite/186_MergerIntoSlowTrafficV2
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 11.4 s in 23 s wall time, route length 135 m
+== bench2drive_187 StaticCutIn, PDM-Lite, job 0 (attempt 1/1)  18:56:32  ->  /home/harsh/b2d_results/pdm_lite/187_StaticCutIn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.9 s in 29 s wall time, route length 126 m
+== bench2drive_188 HardBreakRoute, PDM-Lite, job 2 (attempt 1/1)  18:57:43  ->  /home/harsh/b2d_results/pdm_lite/188_HardBreakRoute
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.2 s in 25 s wall time, route length 133 m
+== bench2drive_189 MergerIntoSlowTrafficV2, PDM-Lite, job 0 (attempt 1/1)  18:58:23  ->  /home/harsh/b2d_results/pdm_lite/189_MergerIntoSlowTrafficV2
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 29.1 s in 59 s wall time, route length 145 m
+== bench2drive_190 ControlLoss, PDM-Lite, job 2 (attempt 1/1)  19:00:03  ->  /home/harsh/b2d_results/pdm_lite/190_ControlLoss
+- status: Completed
+- driving score 97.11, route completion 100.0 %, infraction penalty 0.97
+- simulated 15.8 s in 25 s wall time, route length 148 m
+== bench2drive_191 ParkingExit, PDM-Lite, job 0 (attempt 1/1)  19:00:08  ->  /home/harsh/b2d_results/pdm_lite/191_ParkingExit
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 24.8 s in 45 s wall time, route length 131 m
+== bench2drive_192 HardBreakRoute, PDM-Lite, job 0 (attempt 1/1)  19:02:14  ->  /home/harsh/b2d_results/pdm_lite/192_HardBreakRoute
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.2 s in 29 s wall time, route length 132 m
+== bench2drive_193 T_Junction, PDM-Lite, job 2 (attempt 1/1)  19:02:23  ->  /home/harsh/b2d_results/pdm_lite/193_T_Junction
+scripts/run_pdm_lite_route.sh: line 82: 140639 Killed                  SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+   no result after 1 attempts: see /home/harsh/b2d_results/pdm_lite/184_MergerIntoSlowTrafficV2/leaderboard.log
+== bench2drive_194 OppositeVehicleRunningRedLight, PDM-Lite, job 1 (attempt 1/1)  19:02:28  ->  /home/harsh/b2d_results/pdm_lite/194_OppositeVehicleRunningRedLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 11.2 s in 21 s wall time, route length 86 m
+== bench2drive_195 OppositeVehicleRunningRedLight, PDM-Lite, job 1 (attempt 1/1)  19:04:10  ->  /home/harsh/b2d_results/pdm_lite/195_OppositeVehicleRunningRedLight
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 28.6 s in 44 s wall time, route length 131 m
+== bench2drive_196 SignalizedJunctionRightTurn, PDM-Lite, job 0 (attempt 1/1)  19:04:22  ->  /home/harsh/b2d_results/pdm_lite/196_SignalizedJunctionRightTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 6.8 s in 13 s wall time, route length 78 m
+== bench2drive_197 SignalizedJunctionRightTurn, PDM-Lite, job 1 (attempt 1/1)  19:05:45  ->  /home/harsh/b2d_results/pdm_lite/197_SignalizedJunctionRightTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.8 s in 25 s wall time, route length 74 m
+== bench2drive_198 NonSignalizedJunctionLeftTurn, PDM-Lite, job 0 (attempt 1/1)  19:06:08  ->  /home/harsh/b2d_results/pdm_lite/198_NonSignalizedJunctionLeftTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 11.6 s in 30 s wall time, route length 77 m
+== bench2drive_199 SignalizedJunctionRightTurn, PDM-Lite, job 1 (attempt 1/1)  19:07:37  ->  /home/harsh/b2d_results/pdm_lite/199_SignalizedJunctionRightTurn
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 51.7 s in 85 s wall time, route length 86 m
+== bench2drive_200 BlockedIntersection, PDM-Lite, job 0 (attempt 1/1)  19:08:57  ->  /home/harsh/b2d_results/pdm_lite/200_BlockedIntersection
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 19.3 s in 33 s wall time, route length 86 m
+== bench2drive_201 EnterActorFlow, PDM-Lite, job 0 (attempt 1/1)  19:10:50  ->  /home/harsh/b2d_results/pdm_lite/201_EnterActorFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 21.1 s in 52 s wall time, route length 80 m
+== bench2drive_202 PedestrianCrossing, PDM-Lite, job 0 (attempt 1/1)  19:13:04  ->  /home/harsh/b2d_results/pdm_lite/202_PedestrianCrossing
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 49.3 s in 144 s wall time, route length 82 m
+== bench2drive_203 PedestrianCrossing, PDM-Lite, job 0 (attempt 1/1)  19:16:52  ->  /home/harsh/b2d_results/pdm_lite/203_PedestrianCrossing
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.9 s in 31 s wall time, route length 70 m
+== bench2drive_204 BlockedIntersection, PDM-Lite, job 0 (attempt 1/1)  19:18:44  ->  /home/harsh/b2d_results/pdm_lite/204_BlockedIntersection
+- status: Completed
+- driving score 60.00, route completion 100.0 %, infraction penalty 0.60
+- simulated 232.0 s in 584 s wall time, route length 78 m
+== bench2drive_205 PedestrianCrossing, PDM-Lite, job 1 (attempt 1/1)  19:19:00  ->  /home/harsh/b2d_results/pdm_lite/205_PedestrianCrossing
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 17.6 s in 29 s wall time, route length 70 m
+== bench2drive_206 T_Junction, PDM-Lite, job 0 (attempt 1/1)  19:21:04  ->  /home/harsh/b2d_results/pdm_lite/206_T_Junction
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 18.4 s in 38 s wall time, route length 68 m
+== bench2drive_207 T_Junction, PDM-Lite, job 1 (attempt 1/1)  19:21:28  ->  /home/harsh/b2d_results/pdm_lite/207_T_Junction
+scripts/run_pdm_lite_route.sh: line 82: 142847 Killed                  SAVE_PATH=$run/viz/ ROUTES=$xml timeout 1800 "$VPY" -u "$REPO/scripts/b2d_evaluator.py" --routes="$xml" --repetitions=1 --track=MAP --checkpoint="$run/result.json" --timeout=600 --agent="$REPO/expert/agents/pdm_lite_agent.py" --agent-config=none --traffic-manager-seed="$seed" --port="$port" --traffic-manager-port="$tm_port" > "$run/leaderboard.log" 2>&1
+   no result after 1 attempts: see /home/harsh/b2d_results/pdm_lite/193_T_Junction/leaderboard.log
+== bench2drive_208 NonSignalizedJunctionLeftTurnEnterFlow, PDM-Lite, job 2 (attempt 1/1)  19:22:03  ->  /home/harsh/b2d_results/pdm_lite/208_NonSignalizedJunctionLeftTurnEnterFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 48.9 s in 85 s wall time, route length 121 m
+== bench2drive_209 NonSignalizedJunctionLeftTurnEnterFlow, PDM-Lite, job 0 (attempt 1/1)  19:23:52  ->  /home/harsh/b2d_results/pdm_lite/209_NonSignalizedJunctionLeftTurnEnterFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.9 s in 27 s wall time, route length 79 m
+== bench2drive_210 SignalizedJunctionLeftTurnEnterFlow, PDM-Lite, job 2 (attempt 1/1)  19:23:53  ->  /home/harsh/b2d_results/pdm_lite/210_SignalizedJunctionLeftTurnEnterFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 37.5 s in 68 s wall time, route length 82 m
+== bench2drive_211 T_Junction, PDM-Lite, job 1 (attempt 1/1)  19:24:00  ->  /home/harsh/b2d_results/pdm_lite/211_T_Junction
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.4 s in 24 s wall time, route length 85 m
+== bench2drive_212 T_Junction, PDM-Lite, job 1 (attempt 1/1)  19:25:47  ->  /home/harsh/b2d_results/pdm_lite/212_T_Junction
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 12.4 s in 25 s wall time, route length 81 m
+== bench2drive_213 SignalizedJunctionLeftTurnEnterFlow, PDM-Lite, job 0 (attempt 1/1)  19:25:48  ->  /home/harsh/b2d_results/pdm_lite/213_SignalizedJunctionLeftTurnEnterFlow
+- status: Completed
+- driving score 60.00, route completion 100.0 %, infraction penalty 0.60
+- simulated 67.5 s in 128 s wall time, route length 85 m
+== bench2drive_214 NonSignalizedJunctionLeftTurnEnterFlow, PDM-Lite, job 2 (attempt 1/1)  19:27:38  ->  /home/harsh/b2d_results/pdm_lite/214_NonSignalizedJunctionLeftTurnEnterFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.6 s in 31 s wall time, route length 84 m
+== bench2drive_215 NonSignalizedJunctionLeftTurnEnterFlow, PDM-Lite, job 0 (attempt 1/1)  19:27:55  ->  /home/harsh/b2d_results/pdm_lite/215_NonSignalizedJunctionLeftTurnEnterFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 29.8 s in 66 s wall time, route length 154 m
+== bench2drive_216 NonSignalizedJunctionLeftTurnEnterFlow, PDM-Lite, job 1 (attempt 1/1)  19:28:27  ->  /home/harsh/b2d_results/pdm_lite/216_NonSignalizedJunctionLeftTurnEnterFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 14.9 s in 45 s wall time, route length 81 m
+== bench2drive_217 SignalizedJunctionLeftTurnEnterFlow, PDM-Lite, job 2 (attempt 1/1)  19:31:33  ->  /home/harsh/b2d_results/pdm_lite/217_SignalizedJunctionLeftTurnEnterFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.3 s in 41 s wall time, route length 81 m
+== bench2drive_218 SignalizedJunctionLeftTurnEnterFlow, PDM-Lite, job 0 (attempt 1/1)  19:31:37  ->  /home/harsh/b2d_results/pdm_lite/218_SignalizedJunctionLeftTurnEnterFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 38.0 s in 111 s wall time, route length 87 m
+== bench2drive_219 SignalizedJunctionLeftTurnEnterFlow, PDM-Lite, job 1 (attempt 1/1)  19:33:07  ->  /home/harsh/b2d_results/pdm_lite/219_SignalizedJunctionLeftTurnEnterFlow
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 15.2 s in 42 s wall time, route length 77 m
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 14.6 s in 44 s wall time, route length 83 m
+- status: Completed
+- driving score 100.00, route completion 100.0 %, infraction penalty 1.00
+- simulated 13.9 s in 26 s wall time, route length 88 m
+finished 2026-10-27 19:36:21
+# PDM-Lite on Bench2Drive
+
+- routes with a result: 211 of 220 (Bench2Drive's numbers are over all 220); 9 run without one (listed at the end)
+- **driving score 97.04**, **success rate 92.4 %** (Bench2Drive's merge_route_json.py)
+- mean route completion 99.4 %, mean penalty 0.973
+- simulated 99 min in 4.8 h of leaderboard time (server start-up not included)
